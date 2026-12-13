@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Smart Curb System — Cairo Governorate UI Prototype (UI01–UI16)</title>
+<style>
+  :root {
+    --navy: #0f172a;
+    --navy-light: #1e293b;
+    --primary: #0284c7;
+    --primary-hover: #0369a1;
+    --primary-soft: #e0f2fe;
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --border: #cbd5e1;
+    --border-light: #e2e8f0;
+    --text: #0f172a;
+    --muted: #475569;
+    --success: #059669;
+    --success-bg: #ecfdf5;
+    --success-border: #a7f3d0;
+    --warning: #d97706;
+    --warning-bg: #fffbeb;
+    --warning-border: #fde68a;
+    --danger: #dc2626;
+    --danger-bg: #fef2f2;
+    --danger-border: #fecaca;
+    --radius: 10px;
+    --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    min-height: 100vh;
+    padding-bottom: 92px;
+  }
+  body.screenshot-mode { padding-bottom: 24px; }
+  body.screenshot-mode #proto-bar { display: none; }
+  body.screenshot-mode #restore-btn { display: flex; }
+
+  /* Top Horizontal Navigation Bar (Shared across all 5 portals) */
+  header.topbar {
+    background: var(--navy);
+    color: #fff;
+    padding: 0 28px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 3px solid var(--primary);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.2px;
+  }
+  .brand-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: var(--primary);
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 15px;
+  }
+  .brand small {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    color: #94a3b8;
+    margin-top: -2px;
+  }
+  nav.portal-tabs {
+    display: flex;
+    gap: 8px;
+    height: 100%;
+    align-items: center;
+  }
+  nav.portal-tabs button {
+    background: transparent;
+    border: none;
+    color: #cbd5e1;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 9px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  nav.portal-tabs button:hover { background: var(--navy-light); color: #fff; }
+  nav.portal-tabs button.active { background: var(--primary); color: #fff; }
+  .user-pill {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    background: var(--navy-light);
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid #334155;
+  }
+  .role-dot { width: 8px; height: 8px; border-radius: 50%; background: #38bdf8; }
+
+  /* Main Container */
+  main.container {
+    max-width: 960px;
+    margin: 24px auto;
+    padding: 0 20px;
+  }
+  .breadcrumbs {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .breadcrumbs span.sep { margin: 0 6px; color: #94a3b8; }
+  .breadcrumbs strong { color: var(--text); }
+  .screen-tag {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+    background: var(--primary-soft);
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+
+  /* Step Indicator for Linear Booking Flow */
+  .stepper {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .step {
+    flex: 1;
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .step.active { border-color: var(--primary); color: var(--primary); background: #f0f9ff; }
+  .step.done { border-color: var(--success-border); color: var(--success); background: var(--success-bg); }
+  .step-num {
+    width: 22px; height: 22px; border-radius: 50%;
+    background: var(--border-light); color: var(--muted);
+    display: grid; place-items: center; font-size: 12px;
+  }
+  .step.active .step-num { background: var(--primary); color: #fff; }
+  .step.done .step-num { background: var(--success); color: #fff; }
+
+  /* Cards */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 26px;
+  }
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border-light);
+  }
+  .card-header h1 { font-size: 21px; font-weight: 700; margin-bottom: 4px; }
+  .card-header p { font-size: 14px; color: var(--muted); }
+
+  /* Form Elements */
+  .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+  .form-group { display: flex; flex-direction: column; gap: 6px; }
+  .form-group.full { grid-column: 1 / -1; }
+  label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  input[type="text"], input[type="number"], select, textarea {
+    padding: 10px 12px;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #fff;
+    color: var(--text);
+    transition: 0.15s;
+  }
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+  }
+  input.input-error {
+    border-color: var(--danger);
+    background: var(--danger-bg);
+  }
+  .field-error { font-size: 12px; color: var(--danger); font-weight: 600; }
+  .field-hint { font-size: 12px; color: var(--muted); }
+
+  /* Pill Radio / Day Checkboxes */
+  .pill-group { display: flex; gap: 10px; flex-wrap: wrap; }
+  .pill {
+    padding: 9px 16px;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    background: #fff;
+    cursor: pointer;
+    color: var(--text);
+  }
+  .pill.selected {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+    color: var(--primary-hover);
+  }
+
+  /* Tooltip (Discoverability - Ch8 Slide 21) */
+  .tip {
+    position: relative;
+    display: inline-grid;
+    place-items: center;
+    width: 17px; height: 17px;
+    border-radius: 50%;
+    background: #e2e8f0;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    cursor: help;
+  }
+  .tip:hover::after {
+    content: attr(data-tip);
+    position: absolute;
+    bottom: 130%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 240px;
+    background: var(--navy);
+    color: #fff;
+    padding: 8px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.4;
+    z-index: 30;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  }
+
+  /* Buttons & Shortcuts */
+  .actions {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border-light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .btn-group { display: flex; gap: 10px; }
+  .btn {
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1.5px solid transparent;
+    transition: 0.15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover { background: var(--primary-hover); }
+  .btn-success { background: var(--success); color: #fff; }
+  .btn-success:hover { background: #047857; }
+  .btn-danger { background: var(--danger); color: #fff; }
+  .btn-danger:hover { background: #b91c1c; }
+  .btn-secondary { background: #fff; color: var(--text); border-color: var(--border); }
+  .btn-secondary:hover { background: #f8fafc; }
+  .kbd {
+    font-size: 11px;
+    font-weight: 600;
+    background: rgba(255,255,255,0.2);
+    padding: 1px 6px;
+    border-radius: 4px;
+  }
+  .btn-secondary .kbd { background: #e2e8f0; color: var(--muted); }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .badge-ok { background: var(--success-bg); color: var(--success); border: 1px solid var(--success-border); }
+  .badge-warn { background: var(--warning-bg); color: var(--warning); border: 1px solid var(--warning-border); }
+  .badge-err { background: var(--danger-bg); color: var(--danger); border: 1px solid var(--danger-border); }
+  .badge-info { background: var(--primary-soft); color: var(--primary-hover); }
+
+  /* Tables & Zone List */
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  th, td {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border-light);
+    font-size: 14px;
+  }
+  th { background: #f8fafc; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+
+  .zone-item {
+    border: 1.5px solid var(--border-light);
+    border-radius: 10px;
+    padding: 16px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    transition: 0.15s;
+  }
+  .zone-item:hover { border-color: var(--primary); background: #f8fafc; }
+  .zone-meta { font-size: 13px; color: var(--muted); margin-top: 3px; }
+
+  /* Alert / Closure Banners */
+  .banner {
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .banner-ok { background: var(--success-bg); border: 1.5px solid var(--success-border); }
+  .banner-err { background: var(--danger-bg); border: 1.5px solid var(--danger-border); }
+  .banner-warn { background: var(--warning-bg); border: 1.5px solid var(--warning-border); }
+  .banner-icon {
+    width: 40px; height: 40px; border-radius: 50%;
+    display: grid; place-items: center; font-size: 20px; font-weight: 800; flex-shrink: 0;
+  }
+  .banner-ok .banner-icon { background: var(--success); color: #fff; }
+  .banner-err .banner-icon { background: var(--danger); color: #fff; }
+  .banner-warn .banner-icon { background: var(--warning); color: #fff; }
+  .banner h2 { font-size: 18px; margin-bottom: 4px; }
+  .banner p { font-size: 14px; color: var(--muted); }
+
+  .kv-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 16px 0;
+  }
+  .kv-box {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    padding: 12px;
+  }
+  .kv-box span { display: block; font-size: 11px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .kv-box strong { font-size: 16px; color: var(--text); }
+
+  .alt-box {
+    background: #f0f9ff;
+    border: 1.5px solid #bae6fd;
+    border-radius: 10px;
+    padding: 16px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 14px;
+  }
+
+  /* Toggle Switch */
+  .toggle-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-top: 14px;
+  }
+
+  /* Bottom Prototype Switcher Bar */
+  #proto-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #0f172a;
+    color: #fff;
+    padding: 10px 16px;
+    border-top: 2px solid #334155;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    z-index: 50;
+  }
+  #proto-bar .bar-label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-right: 6px;
+  }
+  #proto-bar button {
+    background: #1e293b;
+    color: #cbd5e1;
+    border: 1px solid #334155;
+    padding: 5px 9px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  #proto-bar button:hover { background: #334155; color: #fff; }
+  #proto-bar button.current { background: var(--primary); color: #fff; border-color: var(--primary); }
+  #proto-bar button.shot-btn {
+    margin-left: auto;
+    background: #059669;
+    border-color: #059669;
+    color: #fff;
+  }
+  #restore-btn {
+    display: none;
+    position: fixed;
+    bottom: 12px;
+    right: 12px;
+    background: rgba(15, 23, 42, 0.75);
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    z-index: 60;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-icon">SC</div>
+    <div>
+      Smart Curb System
+      <small id="subsystem-label">Cairo Governorate — Curb Reservation Subsystem</small>
+    </div>
+  </div>
+  <nav class="portal-tabs" id="portal-tabs"></nav>
+  <div class="user-pill">
+    <span class="role-dot"></span>
+    <span id="role-label">Driver Portal</span>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumbs">
+    <div id="breadcrumb-trail"></div>
+    <span class="screen-tag" id="screen-id-badge">UI01</span>
+  </div>
+  <div id="screen-root"></div>
+</main>
+
+<div id="proto-bar">
+  <span class="bar-label">Screens:</span>
+  <button onclick="go('UI01')" data-id="UI01">UI01</button>
+  <button onclick="go('UI02')" data-id="UI02">UI02</button>
+  <button onclick="go('UI03')" data-id="UI03">UI03</button>
+  <button onclick="go('UI04')" data-id="UI04">UI04</button>
+  <button onclick="go('UI05')" data-id="UI05">UI05</button>
+  <button onclick="go('UI06')" data-id="UI06">UI06</button>
+  <button onclick="go('UI07')" data-id="UI07">UI07</button>
+  <button onclick="go('UI08')" data-id="UI08">UI08</button>
+  <button onclick="go('UI09')" data-id="UI09">UI09</button>
+  <button onclick="go('UI10')" data-id="UI10">UI10</button>
+  <button onclick="go('UI11')" data-id="UI11">UI11</button>
+  <button onclick="go('UI12')" data-id="UI12">UI12</button>
+  <button onclick="go('UI13')" data-id="UI13">UI13</button>
+  <button onclick="go('UI14')" data-id="UI14">UI14</button>
+  <button onclick="go('UI15')" data-id="UI15">UI15</button>
+  <button onclick="go('UI16A')" data-id="UI16A">UI16 (OK)</button>
+  <button onclick="go('UI16B')" data-id="UI16B">UI16 (Err)</button>
+  <button class="shot-btn" onclick="toggleShotMode()">Hide Bar (Screenshot Mode)</button>
+</div>
+<button id="restore-btn" onclick="toggleShotMode()">Show Switcher (H)</button>
+
+<script>
+const PORTALS = {
+  driver: {
+    role: "Driver Portal",
+    subsystem: "Cairo Governorate — Curb Reservation Subsystem",
+    tabs: [
+      { label: "Book Zone", target: "UI01" },
+      { label: "Booking Status", target: "UI03" }
+    ]
+  },
+  planner: {
+    role: "Traffic Planner Portal",
+    subsystem: "Cairo Governorate — Traffic Policy Subsystem",
+    tabs: [
+      { label: "Set Zone Rules", target: "UI06" },
+      { label: "Rule Approval Status", target: "UI08" }
+    ]
+  },
+  head: {
+    role: "Head of Traffic Planning Portal",
+    subsystem: "Cairo Governorate — Traffic Policy Subsystem",
+    tabs: [
+      { label: "Pending Rule Changes", target: "UI09" }
+    ]
+  },
+  fleet: {
+    role: "Delivery Company Portal",
+    subsystem: "Cairo Governorate — Fleet Management Subsystem",
+    tabs: [
+      { label: "Recurring Fleet Booking", target: "UI13" }
+    ]
+  },
+  shop: {
+    role: "Shop Portal",
+    subsystem: "Cairo Governorate — Merchant Sponsorship Subsystem",
+    tabs: [
+      { label: "Sponsor Free Stop", target: "UI15" }
+    ]
+  }
+};
+
+const SCREENS = {
+  UI01: {
+    portal: "driver", activeTab: "Book Zone",
+    crumb: ["Driver Portal", "Book Zone", "Available Zones"],
+    tag: "UI01 · U09 Book Zone",
+    html: `
+      <div class="stepper">
+        <div class="step active"><span class="step-num">1</span> Available Zones</div>
+        <div class="step"><span class="step-num">2</span> Booking Selection</div>
+        <div class="step"><span class="step-num">3</span> Confirmation</div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h1>Available Curb Zones</h1>
+            <p>Showing only zones with enough physical length for your registered vehicle (FR13).</p>
+          </div>
+          <span class="badge badge-info">Vehicle: Delivery Van (5.5m) · VEH-22</span>
+        </div>
+        <div class="zone-item">
+          <div>
+            <strong>Zone 101 — El-Korba Main St, Heliopolis</strong>
+            <div class="zone-meta">12m free space · Delivery Vans allowed · Rate: <strong>25 EGP / 20 min</strong></div>
+          </div>
+          <button class="btn btn-primary" onclick="go('UI02')">Select Zone →</button>
+        </div>
+        <div class="zone-item">
+          <div>
+            <strong>Zone 102 — Baghdad St, Heliopolis</strong>
+            <div class="zone-meta">18m free space · Delivery & Cargo Bikes · Rate: <strong>10 EGP / 20 min</strong></div>
+          </div>
+          <button class="btn btn-primary" onclick="go('UI02')">Select Zone →</button>
+        </div>
+        <div class="zone-item">
+          <div>
+            <strong>Zone 203 — Talaat Harb St, Downtown</strong>
+            <div class="zone-meta">14m free space · Delivery Vans allowed · Rate: <strong>20 EGP / 20 min</strong></div>
+          </div>
+          <button class="btn btn-primary" onclick="go('UI02')">Select Zone →</button>
+        </div>
+      </div>`
+  },
+
+  UI02: {
+    portal: "driver", activeTab: "Book Zone",
+    crumb: ["Driver Portal", "Book Zone", "Available Zones", "Booking Selection"],
+    tag: "UI02 · U09 Book Zone",
+    html: `
+      <div class="stepper">
+        <div class="step done"><span class="step-num">✓</span> Available Zones</div>
+        <div class="step active"><span class="step-num">2</span> Booking Selection</div>
+        <div class="step"><span class="step-num">3</span> Confirmation</div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h1>Booking Selection</h1>
+            <p>Choose your start time and slot duration (10, 20, or 30 minutes). Validated using server time.</p>
+          </div>
+          <span class="badge badge-ok">Zone 101 · 12m Free</span>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Selected Zone</label>
+            <input type="text" value="Zone 101 — El-Korba Main St" readonly />
+          </div>
+          <div class="form-group">
+            <label>Start Time <span class="tip" data-tip="All bookings are validated against Cairo Smart Curb server time with a 5-minute late-arrival grace period.">?</span></label>
+            <input type="text" value="10:00 PM" />
+          </div>
+          <div class="form-group full">
+            <label>Slot Duration (FR14)</label>
+            <div class="pill-group">
+              <button class="pill">10 min (15 EGP)</button>
+              <button class="pill selected">20 min (25 EGP)</button>
+              <button class="pill">30 min (35 EGP)</button>
+            </div>
+          </div>
+        </div>
+        <div class="kv-grid" style="grid-template-columns: repeat(3, 1fr); margin-top: 20px;">
+          <div class="kv-box"><span>Vehicle Footprint</span><strong>5.5m (Delivery Van)</strong></div>
+          <div class="kv-box"><span>Grace Period</span><strong>5 Minutes</strong></div>
+          <div class="kv-box"><span>Estimated Fee</span><strong>25 EGP</strong></div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-secondary" onclick="go('UI01')">← Cancel <span class="kbd">Esc</span></button>
+          <div class="btn-group">
+            <button class="btn btn-secondary" onclick="go('UI04')">Simulate Full</button>
+            <button class="btn btn-secondary" onclick="go('UI05')">Simulate 40% Cap</button>
+            <button class="btn btn-primary" onclick="go('UI03')">Confirm Booking <span class="kbd">Ctrl+↵</span></button>
+          </div>
+        </div>
+      </div>`
+  },
+
+  UI03: {
+    portal: "driver", activeTab: "Booking Status",
+    crumb: ["Driver Portal", "Booking Status", "Booking Confirmation"],
+    tag: "UI03 · U09 Book Zone",
+    html: `
+      <div class="stepper">
+        <div class="step done"><span class="step-num">✓</span> Available Zones</div>
+        <div class="step done"><span class="step-num">✓</span> Booking Selection</div>
+        <div class="step done"><span class="step-num">✓</span> Confirmation</div>
+      </div>
+      <div class="card">
+        <div class="banner banner-ok">
+          <div class="banner-icon">✓</div>
+          <div>
+            <h2>Booking Confirmed</h2>
+            <p>Your curb slot has been reserved and deducted from Zone 101's available length. Server time synchronized.</p>
+          </div>
+        </div>
+        <div class="kv-grid">
+          <div class="kv-box"><span>Booking ID</span><strong>qew1</strong></div>
+          <div class="kv-box"><span>Timestamp</span><strong>9:30 PM</strong></div>
+          <div class="kv-box"><span>Grace Period</span><strong>5 mins</strong></div>
+          <div class="kv-box"><span>Total Fee</span><strong>25 EGP</strong></div>
+        </div>
+        <div class="toggle-row">
+          <div>
+            <strong>Hands-Free Audio Guidance</strong>
+            <div class="field-hint">Reads zone arrival cues and grace period countdown aloud while driving.</div>
+          </div>
+          <span class="badge badge-ok">Enabled</span>
+        </div>
+        <div class="actions">
+          <button class="btn btn-secondary" onclick="go('UI01')">← Book Another Zone</button>
+          <button class="btn btn-primary" onclick="go('UI01')">Done</button>
+        </div>
+      </div>`
+  },
+
+  UI04: {
+    portal: "driver", activeTab: "Booking Status",
+    crumb: ["Driver Portal", "Booking Status", "Booking Declined"],
+    tag: "UI04 · U09 Book Zone",
+    html: `
+      <div class="card">
+        <div class="banner banner-warn">
+          <div class="banner-icon">!</div>
+          <div>
+            <h2>Zone Full — Insufficient Space</h2>
+            <p>Zone 101 does not have enough free curb length remaining for your 5.5m vehicle at 10:00 PM (FR15).</p>
+          </div>
+        </div>
+        <h3 style="font-size:15px; margin-bottom:6px;">Recommended Nearby Alternative (FR16)</h3>
+        <div class="alt-box">
+          <div>
+            <strong>Zone 203 — Talaat Harb St · 3:00 PM</strong>
+            <div class="field-hint">14m free space · 20 min slot · Estimated fee: 20 EGP</div>
+          </div>
+          <button class="btn btn-primary" onclick="go('UI02')">Book Alternative →</button>
+        </div>
+        <div class="actions">
+          <button class="btn btn-secondary" onclick="go('UI02')">← Return to Booking Form</button>
+          <button class="btn btn-secondary" onclick="go('UI01')">Browse All Zones</button>
+        </div>
+      </div>`
+  },
+
+  UI05: {
+    portal: "driver", activeTab: "Booking Status",
+    crumb: ["Driver Portal", "Booking Status", "Booking Rejected"],
+    tag: "UI05 · U09 Book Zone",
+    html: `
+      <div class="card">
+        <div class="banner banner-err">
+          <div class="banner-icon">✕</div>
+          <div>
+            <h2>Booking Rejected — 40% Peak-Hour Cap Reached</h2>
+            <p>Your delivery company currently holds 40% of Zone 101's capacity during peak hours. Curb Use Regulation (FR17) prevents additional bookings for this zone during peak times.</p>
+          </div>
+        </div>
+        <div class="kv-grid" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="kv-box"><span>Requested Zone</span><strong>Zone 101</strong></div>
+          <div class="kv-box"><span>Company Share</span><strong style="color:var(--danger)">40% / 40% Max</strong></div>
+          <div class="kv-box"><span>Next Off-Peak Slot</span><strong>11:00 PM</strong></div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-secondary" onclick="go('UI02')">← Return to Booking Form</button>
+          <button class="btn btn-primary" onclick="go('UI01')">Back to Available Zones</button>
+        </div>
+      </div>`
+  },
+
+  UI06: {
+    portal: "planner", activeTab: "Set Zone Rules",
+    crumb: ["Traffic Planner Portal", "Set Zone Rules", "Zone Rules Form"],
+    tag: "UI06 · U03 Set Rules",
+    html: `
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h1>Zone Rules Configuration Form</h1>
+            <p>Define curb zone length, allowed vehicle type, operating schedule, and slot pricing. New rules are saved as Pending Approval (FR03).</p>
+          </div>
+          <span class="badge badge-info">Draft · New Version</span>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Street / Curb Zone</label>
+            <select><option>Zone 101 — El-Korba Main St</option><option>Zone 102 — Baghdad St</option></select>
+          </div>
+          <div class="form-group">
+            <label>Zone Length (meters) <span class="tip" data-tip="Must be greater than 0 meters. Disabled parking spots cannot be converted to delivery zones (FR02).">?</span></label>
+            <input type="number" value="18" />
+          </div>
+          <div class="form-group">
+            <label>Allowed Use / Vehicle Type</label>
+            <select><option>Delivery Vans</option><option>Electric Cargo Bikes (Reduced Tier)</option><option>Ride-Hailing Drop-off</option></select>
+          </div>
+          <div class="form-group">
+            <label>Active Days & Hours</label>
+            <input type="text" value="Sun–Thu, 6:00 AM – 7:00 PM" />
+          </div>
+          <div class="form-group">
+            <label>Slot Base Price (EGP)</label>
+            <input type="number" value="20" />
+          </div>
+          <div class="form-group">
+            <label>Effective Wait Rule</label>
+            <input type="text" value="Applied 7 days after Head approval (FR07)" readonly />
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-secondary" onclick="go('UI08')">View Approval Status</button>
+          <div class="btn-group">
+            <button class="btn btn-secondary" onclick="go('UI07')">Simulate Invalid Entry (-5)</button>
+            <button class="btn btn-primary" onclick="go('UI08')">Submit Rule for Approval <span class="kbd">Ctrl+↵</span></button>
+          </div>
+        </div>
+      </div>`
+  },
+
+  UI07: {
+    portal: "planner", activeTab: "Set Zone Rules",
+    crumb: ["Traffic Planner Portal", "Set Zone Rules", "Zone Rules Form Error"],
+    tag: "UI07 · U03 Set Rules",
+    html: `
+      <div class="card">
+        <div class="banner banner-err">
+          <div class="banner-icon">✕</div>
+          <div>
+            <h2>Invalid Entry — Zone Length Must Be Greater Than 0</h2>
+            <p>The submitted value (<strong>-5 meters</strong>) violates FR01 fit criteria. Please enter a positive physical curb length to continue.</p>
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Street / Curb Zone</label>
+            <input type="text" value="Zone 101 — El-Korba Main St" readonly />
+          </div>
+          <div class="form-group">
+            <label>Zone Length (meters)</label>
+            <input type="number" value="-5" class="input-error" />
+            <span class="field-error">Error: Zone length must be &gt; 0 meters.</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="go('UI06')">← Fix Entry in Zone Rules Form</button>
+        </div>
+      </div>`
+  },
+
+  UI08: {
+    portal: "planner", activeTab: "Rule Approval Status",
+    crumb: ["Traffic Planner Portal", "Rule Approval Status"],
+    tag: "UI08 · U03 Set Rules",
+    html: `
+      <div class="card">
+        <div class="banner banner-ok">
+          <div class="banner-icon">✓</div>
+          <div>
+            <h2>Rule Submitted for Managerial Approval</h2>
+            <p>Your proposed rule for <strong>Zone 101</strong> has been saved and routed to the Head of Traffic Planning.</p>
+          </div>
+        </div>
+        <h3 style="font-size:15px; margin-bottom:6px;">Submitted Zone Rules</h3>
+        <table>
+          <thead><tr><th>Zone</th><th>Allowed Type</th><th>Schedule</th><th>Base Price</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Zone 101</strong></td><td>Delivery Vans</td><td>Sun–Thu, 6am–7pm</td><td>20 EGP</td><td><span class="badge badge-warn">Pending</span></td></tr>
+            <tr><td><strong>Zone 100</strong></td><td>Ride Hail</td><td>Daily, 8am–10pm</td><td>15 EGP</td><td><span class="badge badge-ok">Approved</span></td></tr>
+            <tr><td><strong>Zone 098</strong></td><td>Delivery Vans</td><td>Sun–Thu, 7am–5pm</td><td>30 EGP</td><td><span class="badge badge-err">Rejected</span></td></tr>
+          </tbody>
+        </table>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="go('UI06')">← Create Another Zone Rule</button>
+        </div>
+      </div>`
+  },
+
+  UI09: {
+    portal: "head", activeTab: "Pending Rule Changes",
+    crumb: ["Head of Traffic Planning Portal", "Pending Rule Changes"],
+    tag: "UI09 · U04 Approve Rule Change",
+    html: `
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h1>Pending Rule Changes</h1>
+            <p>Review proposed zone rules submitted by Traffic Planners. Approved rules activate after 7 days (FR07).</p>
+          </div>
+          <span class="badge badge-warn">2 Pending Proposals</span>
+        </div>
+        <table>
+          <thead><tr><th>Rule ID</th><th>Zone</th><th>Proposed Use & Schedule</th><th>Base Price</th><th>Submitted By</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>Rule 204</strong></td><td>Zone 101</td><td>Delivery · Sun–Thu 6am–7pm</td><td>20 EGP</td><td>Eng. Shaimaa Rafaat</td>
+              <td><button class="btn btn-primary" onclick="go('UI10')">Review →</button></td>
+            </tr>
+            <tr>
+              <td><strong>Rule 205</strong></td><td>Zone 102</td><td>Cargo Bikes · Daily 8am–8pm</td><td>15 EGP</td><td>Eng. Shaimaa Rafaat</td>
+              <td><button class="btn btn-primary" onclick="go('UI10')">Review →</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>`
+  },
+
+  UI10: {
+    portal: "head", activeTab: "Pending Rule Changes",
+    crumb: ["Head of Traffic Planning Portal", "Pending Rule Changes", "Review Rule 204"],
+    tag: "UI10 · U04 Approve Rule Change",
+    html: `
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h1>Review Rule Change — Rule 204</h1>
+            <p>Inspect proposed attributes and submit your approval or rejection with reviewer comments (FR06).</p>
+          </div>
+          <span class="badge badge-warn">Pending Decision</span>
+        </div>
+        <div class="kv-grid">
+          <div class="kv-box"><span>Rule ID</span><strong>204</strong></div>
+          <div class="kv-box"><span>Target Zone</span><strong>Zone 101</strong></div>
+          <div class="kv-box"><span>Proposed Use</span><strong>Delivery (6am–7pm)</strong></div>
+          <div class="kv-box"><span>Base Price</span><strong>20 EGP</strong></div>
+        </div>
+        <div class="form-group full" style="margin-top:16px;">
+          <label>Reviewer Comments <span class="tip" data-tip="Comments are logged with your decision and shared with the Traffic Planner.">?</span></label>
+          <textarea rows="3">Approved for Heliopolis peak congestion reduction. Standard 7-day notice applies.</textarea>
+        </div>
+        <div class="actions">
+          <button class="btn btn-secondary" onclick="go('UI09')">← Back to Pending List</button>
+          <div class="btn-group">
+            <button class="btn btn-danger" onclick="go('UI12')">Reject Rule</button>
+            <button class="btn btn-success" onclick="go('UI11')">Approve Rule →</button>
+          </div>
+        </div>
+      </div>`
+  },
+
+  UI11: {
+    portal: "head", activeTab: "Pending Rule Changes",
+    crumb: ["Head of Traffic Planning Portal", "Pending Rule Changes", "Rule Approved"],
+    tag: "UI11 · U04 Approve Rule Change",
+    html: `
+      <div class="card">
+        <div class="banner banner-ok">
+          <div class="banner-icon">✓</div>
+          <div>
+            <h2>Rule Change Approved</h2>
+            <p>Rule 204 has been logged, incremented to the next version, and scheduled to go live in 7 days (FR07).</p>
+          </div>
+        </div>
+        <div class="kv-grid" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="kv-box"><span>Rule ID</span><strong>204 (Zone 101)</strong></div>
+          <div class="kv-box"><span>New Version</span><strong>v1.0</strong></div>
+          <div class="kv-box"><span>Effective Apply Date</span><strong>Today + 7 Days</strong></div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="go('UI09')">← Back to Pending Rule Changes</button>
+        </div>
+      </div>`
+  },
+
+  UI12: {
+    portal: "head", activeTab: "Pending Rule Changes",
+    crumb: ["Head of Traffic Planning Portal", "Pending Rule Changes", "Rule Rejected"],
+    tag: "UI12 · U04 Approve Rule Change",
+    html: `
+      <div class="card">
+        <div class="banner banner-err">
+          <div class="banner-icon">✕</div>
+          <div>
+            <h2>Rule Change Rejected</h2>
+            <p>Rule 204 has been marked as <strong>Rejected</strong> and will not be applied. The Traffic Planner has been notified with your comments.</p>
+          </div>
+        </div>
+        <div class="kv-grid" style="grid-template-columns: repeat(3, 1fr);">
+          <div class="kv-box"><span>Rule ID</span><strong>204 (Zone 101)</strong></div>
+          <div class="kv-box"><span>Final Status</span><strong style="color:var(--danger)">Rejected</strong></div>
+          <div class="kv-box"><span>Notification</span><strong>Sent to Planner</strong></div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="go('UI09')">← Back to Pending Rule Changes</button>
+        </div>
+      </div>`
+  },
+
+  UI13: {
+    portal: "fleet", activeTab: "Recurring Fleet Booking",
+    crumb: ["Delivery Company Portal", "Recurring Fleet Booking", "New Schedule"],
+    tag: "UI13 · U10 Set Recurring Booking",
+    html: `
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h1>Recurring Fleet Booking Form</h1>
+            <p>Schedule repeating curb slots for a registered driver and vehicle (FR21). Each date is validated against zone capacity and the 40% peak-hour cap.</p>
+          </div>
+          <span class="badge badge-info">Fleet Admin</span>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Driver ID</label>
+            <input type="text" value="DRV-104" />
+          </div>
+          <div class="form-group">
+            <label>Vehicle ID</label>
+            <input type="text" value="VEH-22 (5.5m Delivery Van)" />
+          </div>
+          <div class="form-group">
+            <label>Target Curb Zone</label>
+            <select><option>Zone 101 — El-Korba Main St</option><option>Zone 102 — Baghdad St</option></select>
+          </div>
+          <div class="form-group">
+            <label>Start Time <span class="tip" data-tip="Peak hours enforce the 40% max company capacity cap per zone (FR17).">?</span></label>
+            <input type="text" value="9:00 AM" />
+          </div>
+          <div class="form-group">
+            <label>Repeat Days</label>
+            <div class="pill-group">
+              <button class="pill selected">Sun</button>
+              <button class="pill">Mon</button>
+              <button class="pill selected">Tue</button>
+              <button class="pill">Wed</button>
+              <button class="pill selected">Thu</button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Slot Length (FR14)</label>
+            <div class="pill-group">
+              <button class="pill">10 min</button>
+              <button class="pill selected">20 min</button>
+              <button class="pill">30 min</button>
+            </div>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-secondary" onclick="go('UI13')">Cancel <span class="kbd">Esc</span></button>
+          <button class="btn btn-primary" onclick="go('UI14')">Submit Recurring Booking →</button>
+        </div>
+      </div>`
+  },
+
+  UI14: {
+    portal: "fleet", activeTab: "Recurring Fleet Booking",
+    crumb: ["Delivery Company Portal", "Recurring Fleet Booking", "Booking Summary"],
+    tag: "UI14 · U10 Set Recurring Booking",
+    html: `
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h1>Recurring Booking Summary</h1>
+            <p>Results for <strong>DRV-104 / VEH-22</strong> in <strong>Zone 101 (20 min)</strong>. Alternatives are suggested for rejected dates.</p>
+          </div>
+          <span class="badge badge-warn">1 Booked · 2 Rejected</span>
+        </div>
+        <table>
+          <thead><tr><th>Scheduled Date & Time</th><th>Status</th><th>Reason / Details</th><th>Suggested Alternative</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>Sun, Dec 20 · 9:00 AM</strong></td>
+              <td><span class="badge badge-ok">Booked</span></td>
+              <td>Confirmed · Reservation ID: <strong>rb101</strong></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><strong>Tue, Dec 22 · 9:00 AM</strong></td>
+              <td><span class="badge badge-err">Rejected</span></td>
+              <td>Zone 101 is full (insufficient length)</td>
+              <td>Zone 102 at 9:00 AM <button class="btn btn-secondary" style="padding:4px 10px; font-size:12px; margin-left:6px;">Book Alt</button></td>
+            </tr>
+            <tr>
+              <td><strong>Thu, Dec 24 · 9:00 AM</strong></td>
+              <td><span class="badge badge-err">Rejected</span></td>
+              <td>Company 40% peak-hour cap reached (FR17)</td>
+              <td>Zone 101 at 11:00 AM <button class="btn btn-secondary" style="padding:4px 10px; font-size:12px; margin-left:6px;">Book Alt</button></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="go('UI13')">← Create Another Recurring Booking</button>
+        </div>
+      </div>`
+  },
+
+  UI15: {
+    portal: "shop", activeTab: "Sponsor Free Stop",
+    crumb: ["Shop Portal", "Sponsor Free Stop"],
+    tag: "UI15 · U14 Sponsor Free Stop",
+    html: `
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h1>Sponsor a Free Customer Stop</h1>
+            <p>Quickly cover a 10-minute free stop in your adjacent curb zone so customers aren't fined (FR35).</p>
+          </div>
+          <span class="badge badge-ok">5 Sponsorship Credits Remaining</span>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Adjacent Curb Zone</label>
+            <select><option>Zone 101 — Adjacent to Shop Front</option></select>
+          </div>
+          <div class="form-group">
+            <label>Customer License Plate</label>
+            <input type="text" value="ABC 1234" placeholder="e.g., ABC 1234" />
+          </div>
+          <div class="form-group full">
+            <label>Coverage Window <span class="tip" data-tip="Covers 10 minutes free + 5-minute overstay buffer. Unbooked vehicle violations are suppressed during this window.">?</span></label>
+            <input type="text" value="10 Minutes Free Stop (+5 min violation buffer) — Charged to Shop Credits" readonly />
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-secondary" onclick="go('UI15')">Cancel <span class="kbd">Esc</span></button>
+          <div class="btn-group">
+            <button class="btn btn-secondary" onclick="go('UI16B')">Simulate Low Credits</button>
+            <button class="btn btn-primary" onclick="go('UI16A')">Sponsor Free Stop →</button>
+          </div>
+        </div>
+      </div>`
+  },
+
+  UI16A: {
+    portal: "shop", activeTab: "Sponsor Free Stop",
+    crumb: ["Shop Portal", "Sponsor Free Stop", "Sponsorship Result"],
+    tag: "UI16 (Confirmed) · U14 Sponsor Free Stop",
+    html: `
+      <div class="card">
+        <div class="banner banner-ok">
+          <div class="banner-icon">✓</div>
+          <div>
+            <h2>10-Minute Free Stop Confirmed</h2>
+            <p>Sponsorship is active for <strong>ABC 1234</strong> in <strong>Zone 101</strong>. Unbooked-vehicle violations are suppressed for the 10-minute window (+5-minute buffer).</p>
+          </div>
+        </div>
+        <div class="kv-grid">
+          <div class="kv-box"><span>Sponsorship ID</span><strong>sp402</strong></div>
+          <div class="kv-box"><span>Customer Plate</span><strong>ABC 1234</strong></div>
+          <div class="kv-box"><span>Adjacent Zone</span><strong>Zone 101</strong></div>
+          <div class="kv-box"><span>Credits Left</span><strong>4 Remaining</strong></div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="go('UI15')">← Back to Sponsor Stop Form</button>
+        </div>
+      </div>`
+  },
+
+  UI16B: {
+    portal: "shop", activeTab: "Sponsor Free Stop",
+    crumb: ["Shop Portal", "Sponsor Free Stop", "Sponsorship Result"],
+    tag: "UI16 (Error) · U14 Sponsor Free Stop",
+    html: `
+      <div class="card">
+        <div class="banner banner-err">
+          <div class="banner-icon">✕</div>
+          <div>
+            <h2>Sponsorship Failed — Insufficient Credits</h2>
+            <p>Your shop account has <strong>0 sponsorship credits</strong> remaining. Unable to sponsor customer plate <strong>XYZ 9876</strong> in Zone 101. Please recharge your sponsorship account and try again.</p>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="go('UI15')">← Back to Sponsor Stop Form</button>
+        </div>
+      </div>`
+  }
+};
+
+function go(id) {
+  const s = SCREENS[id];
+  const p = PORTALS[s.portal];
+  document.getElementById("subsystem-label").textContent = p.subsystem;
+  document.getElementById("role-label").textContent = p.role;
+  document.getElementById("screen-id-badge").textContent = s.tag;
+
+  const tabsEl = document.getElementById("portal-tabs");
+  tabsEl.innerHTML = p.tabs.map(t =>
+    `<button class="${t.label === s.activeTab ? 'active' : ''}" onclick="go('${t.target}')">${t.label}</button>`
+  ).join("");
+
+  document.getElementById("breadcrumb-trail").innerHTML = s.crumb.map((c, i) =>
+    i === s.crumb.length - 1 ? `<strong>${c}</strong>` : `<span>${c}</span><span class="sep">/</span>`
+  ).join("");
+
+  document.getElementById("screen-root").innerHTML = s.html;
+
+  document.querySelectorAll("#proto-bar button[data-id]").forEach(b => {
+    b.classList.toggle("current", b.dataset.id === id);
+  });
+}
+
+function toggleShotMode() {
+  document.body.classList.toggle("screenshot-mode");
+}
+
+document.addEventListener("keydown", e => {
+  if (e.key.toLowerCase() === "h" && !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) {
+    toggleShotMode();
+  }
+});
+
+go("UI01");
+</script>
+</body>
+</html>
