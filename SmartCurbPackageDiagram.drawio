@@ -1,0 +1,1175 @@
+<mxfile host="app.diagrams.net" agent="SmartCurbUML" pages="3">
+  <diagram id="smartcurb-pkg-full" name="1. Full Package Diagram">
+    <mxGraphModel dx="841" dy="659" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2210" pageHeight="1525" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p1_l1_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.8;" value="" vertex="1">
+          <mxGeometry height="222" width="1530" x="227" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_l1_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=11.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="«layer»  com.smartcurb.presentation" vertex="1">
+          <mxGeometry height="28" width="345" x="227" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vf_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="164" width="340" x="262" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vf_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="view.fleet" vertex="1">
+          <mxGeometry height="24" width="126" x="262" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vf_uc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="U07, U08, U29, U33" vertex="1">
+          <mxGeometry height="20" width="206" x="392" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vf_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «view»" vertex="1">
+          <mxGeometry height="16" width="328" x="268" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vf_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;RegisterVehicleView&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U07)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="272" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vf_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;RemoveVehicleView&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U33)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="272" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vf_cls_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;RegisterDriverView&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U08)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="272" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vf_cls_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;RemoveDriverView&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U29)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="272" y="269" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vz_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="164" width="340" x="637" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vz_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="view.zoning_rules" vertex="1">
+          <mxGeometry height="24" width="151" x="637" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vz_uc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="U01 – U04" vertex="1">
+          <mxGeometry height="20" width="181" x="792" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vz_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «view»" vertex="1">
+          <mxGeometry height="16" width="328" x="643" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vz_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;SetZoneView&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U01)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="647" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vz_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;CopyRulesView&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U02)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="647" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vz_cls_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;SetRuleView&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U03)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="647" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vz_cls_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;ReviewRuleView&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U04)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="647" y="269" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vb_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="164" width="340" x="1012" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vb_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="view.booking" vertex="1">
+          <mxGeometry height="24" width="126" x="1012" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vb_uc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="U09, U10" vertex="1">
+          <mxGeometry height="20" width="206" x="1142" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vb_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «view»" vertex="1">
+          <mxGeometry height="16" width="328" x="1018" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vb_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;BookZoneView&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U09)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="1022" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_vb_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;RecurringBookingView&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U10)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="1022" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ve_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="164" width="340" x="1387" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ve_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="view.enforcement" vertex="1">
+          <mxGeometry height="24" width="143" x="1387" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ve_uc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="U11  (+ U24 note)" vertex="1">
+          <mxGeometry height="20" width="189" x="1534" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ve_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «view»" vertex="1">
+          <mxGeometry height="16" width="328" x="1393" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ve_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;EmptyZoneView&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U11)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="1397" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ve_note" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0;darkOpacity2=0;size=10;fillColor=none;strokeColor=#000000;strokeWidth=0.9;dashed=1;dashPattern=3 2;fontSize=8;fontFamily=Helvetica;fontColor=#000000;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=8;" value="&lt;b&gt;U24: Issue Violation&lt;/b&gt;&lt;br&gt;Automated Sensor / System Event&lt;br&gt;Trigger (No UI View Class)" vertex="1">
+          <mxGeometry height="50" width="320" x="1397" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_l2_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.8;" value="" vertex="1">
+          <mxGeometry height="672" width="1530" x="227" y="422" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_l2_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=11.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="«layer»  com.smartcurb.business" vertex="1">
+          <mxGeometry height="28" width="330" x="227" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_sl_ctrl_box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.1;dashed=1;dashPattern=6 4;" value="" vertex="1">
+          <mxGeometry height="206" width="1496" x="244" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_sl_ctrl_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=10;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="&lt;b&gt;2A. Application / Controller Sub-Layer&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="1472" x="256" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cf_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="138" width="340" x="262" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cf_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.fleet" vertex="1">
+          <mxGeometry height="24" width="143" x="262" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cf_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «controller»" vertex="1">
+          <mxGeometry height="16" width="328" x="268" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cf_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;VehicleController&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U07, U33)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="272" y="512" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cf_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;DriverController&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U08, U29)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="272" y="541" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cz_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="138" width="340" x="637" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cz_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.zoning_rules" vertex="1">
+          <mxGeometry height="24" width="196" x="637" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cz_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «controller»" vertex="1">
+          <mxGeometry height="16" width="328" x="643" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cz_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;ZoneController&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U01)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="647" y="512" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cz_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;RuleController&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U02, U03)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="647" y="541" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cz_cls_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;RuleApprovalController&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U04)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="647" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cb_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="138" width="340" x="1012" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cb_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.booking" vertex="1">
+          <mxGeometry height="24" width="158" x="1012" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cb_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «controller»" vertex="1">
+          <mxGeometry height="16" width="328" x="1018" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cb_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;BookZoneController&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U09)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="1022" y="512" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_cb_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;RecurringBookingController&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U10)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="1022" y="541" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ce_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="138" width="340" x="1387" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ce_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.enforcement" vertex="1">
+          <mxGeometry height="24" width="189" x="1387" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ce_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «controller»" vertex="1">
+          <mxGeometry height="16" width="328" x="1393" y="492" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ce_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;EmptyZoneController&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U11)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="1397" y="512" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ce_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;ViolationController&lt;/b&gt; &lt;font style=&#39;font-size:8px&#39;&gt;(U24)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="320" x="1397" y="541" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_sl_dom_box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.1;dashed=1;dashPattern=6 4;" value="" vertex="1">
+          <mxGeometry height="352" width="1496" x="244" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_sl_dom_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=10;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="&lt;b&gt;2B. Domain Model Sub-Layer&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="1472" x="256" y="734" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_df_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="202" width="340" x="262" y="784" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_df_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.fleet" vertex="1">
+          <mxGeometry height="24" width="126" x="262" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_df_uc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="3 entities" vertex="1">
+          <mxGeometry height="20" width="206" x="392" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_df_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «entity»" vertex="1">
+          <mxGeometry height="16" width="328" x="268" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_df_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="DeliveryCompany" vertex="1">
+          <mxGeometry height="22" width="320" x="272" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_df_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="Driver" vertex="1">
+          <mxGeometry height="22" width="320" x="272" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_df_cls_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="Vehicle" vertex="1">
+          <mxGeometry height="22" width="320" x="272" y="862" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_dz_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="202" width="340" x="637" y="784" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_dz_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.zoning_rules" vertex="1">
+          <mxGeometry height="24" width="166" x="637" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_dz_uc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="6 entities" vertex="1">
+          <mxGeometry height="20" width="166" x="807" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_dz_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «entity»" vertex="1">
+          <mxGeometry height="16" width="328" x="643" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_dz_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="Street" vertex="1">
+          <mxGeometry height="22" width="320" x="647" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_dz_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="Zone" vertex="1">
+          <mxGeometry height="22" width="320" x="647" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_dz_cls_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="TrafficPlanner" vertex="1">
+          <mxGeometry height="22" width="320" x="647" y="862" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_dz_cls_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="HeadOfTrafficPlanning" vertex="1">
+          <mxGeometry height="22" width="320" x="647" y="889" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_dz_cls_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="Rule" vertex="1">
+          <mxGeometry height="22" width="320" x="647" y="916" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_dz_cls_5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="RuleVersion" vertex="1">
+          <mxGeometry height="22" width="320" x="647" y="943" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_db_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="202" width="340" x="1012" y="784" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_db_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.booking" vertex="1">
+          <mxGeometry height="24" width="128" x="1012" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_db_uc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="2 entities" vertex="1">
+          <mxGeometry height="20" width="204" x="1144" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_db_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «entity»" vertex="1">
+          <mxGeometry height="16" width="328" x="1018" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_db_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="RecurringSchedule" vertex="1">
+          <mxGeometry height="22" width="320" x="1022" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_db_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="Booking" vertex="1">
+          <mxGeometry height="22" width="320" x="1022" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_de_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="202" width="340" x="1387" y="784" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_de_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.enforcement" vertex="1">
+          <mxGeometry height="24" width="158" x="1387" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_de_uc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="3 entities" vertex="1">
+          <mxGeometry height="20" width="174" x="1549" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_de_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «entity»" vertex="1">
+          <mxGeometry height="16" width="328" x="1393" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_de_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="EmergencyOverride" vertex="1">
+          <mxGeometry height="22" width="320" x="1397" y="808" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_de_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="Violation" vertex="1">
+          <mxGeometry height="22" width="320" x="1397" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_de_cls_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="Notification" vertex="1">
+          <mxGeometry height="22" width="320" x="1397" y="862" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_de_note" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0;darkOpacity2=0;size=10;fillColor=none;strokeColor=#000000;strokeWidth=0.9;dashed=1;dashPattern=3 2;fontSize=8;fontFamily=Helvetica;fontColor=#000000;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=8;" value="Notification is also used optionally&lt;br&gt;by RuleApprovalController (U04)" vertex="1">
+          <mxGeometry height="50" width="320" x="1397" y="892" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_l3_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.8;" value="" vertex="1">
+          <mxGeometry height="220" width="1530" x="227" y="1196" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_l3_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=11.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="«layer»  com.smartcurb.dataaccess" vertex="1">
+          <mxGeometry height="28" width="345" x="227" y="1168" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_af_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="142" width="340" x="262" y="1234" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_af_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.fleet" vertex="1">
+          <mxGeometry height="24" width="143" x="262" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_af_uc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="3 DAOs" vertex="1">
+          <mxGeometry height="20" width="189" x="409" y="1212" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_af_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «data access»" vertex="1">
+          <mxGeometry height="16" width="328" x="268" y="1238" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_af_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="CompanyDAO" vertex="1">
+          <mxGeometry height="22" width="320" x="272" y="1258" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_af_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="DriverDAO" vertex="1">
+          <mxGeometry height="22" width="320" x="272" y="1285" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_af_cls_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="VehicleDAO" vertex="1">
+          <mxGeometry height="22" width="320" x="272" y="1312" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_az_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="142" width="340" x="637" y="1234" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_az_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.zoning_rules" vertex="1">
+          <mxGeometry height="24" width="196" x="637" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_az_uc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="3 DAOs" vertex="1">
+          <mxGeometry height="20" width="136" x="837" y="1212" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_az_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «data access»" vertex="1">
+          <mxGeometry height="16" width="328" x="643" y="1238" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_az_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="StreetDAO" vertex="1">
+          <mxGeometry height="22" width="320" x="647" y="1258" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_az_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="ZoneDAO" vertex="1">
+          <mxGeometry height="22" width="320" x="647" y="1285" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_az_cls_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="RuleDAO" vertex="1">
+          <mxGeometry height="22" width="320" x="647" y="1312" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ab_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="142" width="340" x="1012" y="1234" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ab_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.booking" vertex="1">
+          <mxGeometry height="24" width="158" x="1012" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ab_uc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="2 DAOs" vertex="1">
+          <mxGeometry height="20" width="174" x="1174" y="1212" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ab_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «data access»" vertex="1">
+          <mxGeometry height="16" width="328" x="1018" y="1238" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ab_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="ScheduleDAO" vertex="1">
+          <mxGeometry height="22" width="320" x="1022" y="1258" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ab_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="BookingDAO" vertex="1">
+          <mxGeometry height="22" width="320" x="1022" y="1285" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ae_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="142" width="340" x="1387" y="1234" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ae_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=8;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.enforcement" vertex="1">
+          <mxGeometry height="24" width="189" x="1387" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ae_uc" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="2 DAOs" vertex="1">
+          <mxGeometry height="20" width="143" x="1580" y="1212" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ae_st" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=8.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«package»  «data access»" vertex="1">
+          <mxGeometry height="16" width="328" x="1393" y="1238" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ae_cls_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="ViolationDAO" vertex="1">
+          <mxGeometry height="22" width="320" x="1397" y="1258" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ae_cls_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.9;align=center;verticalAlign=middle;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="NotificationDAO" vertex="1">
+          <mxGeometry height="22" width="320" x="1397" y="1285" as="geometry" />
+        </mxCell>
+        <mxCell id="e_v_c_0" edge="1" parent="1" source="p1_vf_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.25;rounded=0;fontSize=8.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" target="p1_cf_body" value="«use»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_v_c_1" edge="1" parent="1" source="p1_vz_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.25;rounded=0;fontSize=8.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" target="p1_cz_body" value="«use»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_v_c_2" edge="1" parent="1" source="p1_vb_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.25;rounded=0;fontSize=8.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" target="p1_cb_body" value="«use»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_v_c_3" edge="1" parent="1" source="p1_ve_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.25;rounded=0;fontSize=8.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" target="p1_ce_body" value="«use»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cf_df" edge="1" parent="1" source="p1_cf_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.25;rounded=0;fontSize=8.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.35;exitY=1.0;exitDx=0;exitDy=0;entryX=0.35;entryY=0.0;entryDx=0;entryDy=0;" target="p1_df_body" value="«use»">
+          <mxGeometry relative="1" x="-0.35" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cz_dz" edge="1" parent="1" source="p1_cz_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.25;rounded=0;fontSize=8.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.35;exitY=1.0;exitDx=0;exitDy=0;entryX=0.35;entryY=0.0;entryDx=0;entryDy=0;" target="p1_dz_body" value="«use»">
+          <mxGeometry relative="1" x="-0.35" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cb_db" edge="1" parent="1" source="p1_cb_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.25;rounded=0;fontSize=8.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" target="p1_db_body" value="«use»">
+          <mxGeometry relative="1" x="-0.35" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ce_de" edge="1" parent="1" source="p1_ce_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.25;rounded=0;fontSize=8.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.65;exitY=1.0;exitDx=0;exitDy=0;entryX=0.65;entryY=0.0;entryDx=0;entryDy=0;" target="p1_de_body" value="«use»">
+          <mxGeometry relative="1" x="-0.35" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cz_de" edge="1" parent="1" source="p1_cz_body" style="dashed=1;dashPattern=4 3;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=0.95;rounded=0;fontSize=7.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.75;exitY=1.0;exitDx=0;exitDy=0;entryX=0.15;entryY=0.0;entryDx=0;entryDy=0;" target="p1_de_body" value="«use» opt. (U04)">
+          <mxGeometry relative="1" x="-0.35" as="geometry">
+            <Array as="points">
+              <mxPoint x="892" y="652" />
+              <mxPoint x="1438" y="652" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cb_df" edge="1" parent="1" source="p1_cb_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=0.95;rounded=0;fontSize=7.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.2;exitY=1.0;exitDx=0;exitDy=0;entryX=0.65;entryY=0.0;entryDx=0;entryDy=0;" target="p1_df_body" value="«use»">
+          <mxGeometry relative="1" x="0.05" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="668" />
+              <mxPoint x="483" y="668" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cb_dz" edge="1" parent="1" source="p1_cb_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=0.95;rounded=0;fontSize=7.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.35;exitY=1.0;exitDx=0;exitDy=0;entryX=0.6;entryY=0.0;entryDx=0;entryDy=0;" target="p1_dz_body" value="«use»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1131" y="684" />
+              <mxPoint x="841" y="684" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ce_df" edge="1" parent="1" source="p1_ce_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=0.95;rounded=0;fontSize=7.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.2;exitY=1.0;exitDx=0;exitDy=0;entryX=0.82;entryY=0.0;entryDx=0;entryDy=0;" target="p1_df_body" value="«use»">
+          <mxGeometry relative="1" x="-0.35" as="geometry">
+            <Array as="points">
+              <mxPoint x="1455" y="700" />
+              <mxPoint x="541" y="700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ce_dz" edge="1" parent="1" source="p1_ce_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=0.95;rounded=0;fontSize=7.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.35;exitY=1.0;exitDx=0;exitDy=0;entryX=0.82;entryY=0.0;entryDx=0;entryDy=0;" target="p1_dz_body" value="«use»">
+          <mxGeometry relative="1" x="-0.1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1506" y="716" />
+              <mxPoint x="916" y="716" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ce_db" edge="1" parent="1" source="p1_ce_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=0.95;rounded=0;fontSize=7.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.82;entryY=0.0;entryDx=0;entryDy=0;" target="p1_db_body" value="«use»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1557" y="664" />
+              <mxPoint x="1291" y="664" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_db_df" edge="1" parent="1" source="p1_db_body" style="dashed=1;dashPattern=6 4;startArrow=open;startFill=0;startSize=7;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.05;rounded=0;fontSize=7.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.2;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" target="p1_df_body" value="«use» (bidir.*)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="1006" />
+              <mxPoint x="432" y="1006" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_db_dz" edge="1" parent="1" source="p1_db_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.05;rounded=0;fontSize=7.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.45;exitY=1.0;exitDx=0;exitDy=0;entryX=0.55;entryY=1.0;entryDx=0;entryDy=0;" target="p1_dz_body" value="«use»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1165" y="1025" />
+              <mxPoint x="824" y="1025" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_de_db" edge="1" parent="1" source="p1_de_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.05;rounded=0;fontSize=7.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.2;exitY=1.0;exitDx=0;exitDy=0;entryX=0.75;entryY=1.0;entryDx=0;entryDy=0;" target="p1_db_body" value="«use»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1455" y="1025" />
+              <mxPoint x="1267" y="1025" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_de_dz" edge="1" parent="1" source="p1_de_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.05;rounded=0;fontSize=7.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.4;exitY=1.0;exitDx=0;exitDy=0;entryX=0.78;entryY=1.0;entryDx=0;entryDy=0;" target="p1_dz_body" value="«use»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1523" y="1044" />
+              <mxPoint x="902" y="1044" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_de_df" edge="1" parent="1" source="p1_de_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.05;rounded=0;fontSize=7.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.6;exitY=1.0;exitDx=0;exitDy=0;entryX=0.28;entryY=1.0;entryDx=0;entryDy=0;" target="p1_df_body" value="«use»">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1591" y="1063" />
+              <mxPoint x="357" y="1063" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_af_df" edge="1" parent="1" source="p1_af_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.15;rounded=0;fontSize=8.0;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.12;exitY=0.0;exitDx=0;exitDy=0;entryX=0.12;entryY=1.0;entryDx=0;entryDy=0;" target="p1_df_body" value="«import»">
+          <mxGeometry relative="1" x="-0.1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_az_dz" edge="1" parent="1" source="p1_az_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.15;rounded=0;fontSize=8.0;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.25;exitY=0.0;exitDx=0;exitDy=0;entryX=0.25;entryY=1.0;entryDx=0;entryDy=0;" target="p1_dz_body" value="«import»">
+          <mxGeometry relative="1" x="-0.1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ab_db" edge="1" parent="1" source="p1_ab_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.15;rounded=0;fontSize=8.0;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" target="p1_db_body" value="«import»">
+          <mxGeometry relative="1" x="-0.1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ae_de" edge="1" parent="1" source="p1_ae_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.15;rounded=0;fontSize=8.0;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.82;exitY=0.0;exitDx=0;exitDy=0;entryX=0.82;entryY=1.0;entryDx=0;entryDy=0;" target="p1_de_body" value="«import»">
+          <mxGeometry relative="1" x="-0.1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_az_de" edge="1" parent="1" source="p1_az_body" style="dashed=1;dashPattern=5 3;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.05;rounded=0;fontSize=7.8;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.75;exitY=0.0;exitDx=0;exitDy=0;entryX=0.9;entryY=1.0;entryDx=0;entryDy=0;" target="p1_de_body" value="«use» (EmergencyOverride)">
+          <mxGeometry relative="1" x="0.05" as="geometry">
+            <Array as="points">
+              <mxPoint x="892" y="1134" />
+              <mxPoint x="1693" y="1134" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bus_ctrl_dao" edge="1" parent="1" style="dashed=1;dashPattern=8 5;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=2.0;rounded=0;fontSize=8.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="132" y="548" />
+              <mxPoint x="132" y="1296" />
+            </Array>
+            <mxPoint x="244" y="548" as="sourcePoint" />
+            <mxPoint x="227" y="1296" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_bus_lbl" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.1;dashed=1;dashPattern=4 3;align=center;verticalAlign=middle;fontSize=8.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;«access»&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Application → Data Access&lt;/b&gt;&lt;br&gt;Controllers invoke DAOs&lt;br&gt;for SQL / CRUD persistence&lt;br&gt;&lt;i&gt;(See summary card →&lt;br&gt;&amp;amp; Tab 3 matrix)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="124" width="170" x="46" y="818" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="smartcurb-pkg-overview" name="2. Layer Architecture Overview">
+    <mxGraphModel dx="1500" dy="960" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="960" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p2_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=19;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="SmartCurb — High-Level Three-Layered Package Architecture &amp;amp; Dependency Rules" vertex="1">
+          <mxGeometry x="48" y="22" width="1400" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_sub" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=10;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="Compact architectural view suitable for inclusion in reports  |  Left: Folded layer packages &amp;amp; allowed dependencies  |  Right: Forbidden dependencies &amp;amp; design rationale" vertex="1">
+          <mxGeometry x="48" y="52" width="1400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_l1_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=16;spacingRight=12;fontSize=9.4;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;«layer»  Presentation / View Layer&lt;/b&gt; &amp;nbsp;&lt;i&gt;(11 View classes + U24 sensor trigger note)&lt;/i&gt;&lt;br&gt;&lt;br&gt;Sub-packages: &amp;nbsp;&lt;b&gt;view.fleet&lt;/b&gt; (4) &amp;nbsp;|&amp;nbsp; &lt;b&gt;view.zoning_rules&lt;/b&gt; (4) &amp;nbsp;|&amp;nbsp; &lt;b&gt;view.booking&lt;/b&gt; (2) &amp;nbsp;|&amp;nbsp; &lt;b&gt;view.enforcement&lt;/b&gt; (1 + U24 note)&lt;br&gt;&lt;i&gt;Responsibility: Display screens, gather user input, show confirmations/errors. No business rules or SQL.&lt;/i&gt;" vertex="1">
+          <mxGeometry x="148" y="132" width="660" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_l1_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=10;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="com.smartcurb.presentation" vertex="1">
+          <mxGeometry x="148" y="108" width="250" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_l2_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.8;" value="" vertex="1">
+          <mxGeometry x="148" y="328" width="660" height="332" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_l2_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.8;align=left;verticalAlign=middle;spacingLeft=10;fontSize=11.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="com.smartcurb.business" vertex="1">
+          <mxGeometry x="148" y="304" width="240" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_l2_sub" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=9.5;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="«layer»  Business Logic Layer (2 sub-layers)" vertex="1">
+          <mxGeometry x="402" y="307" width="398" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_ctrl_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=16;spacingRight=12;fontSize=9.4;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;«sub-layer»  Application / Controller&lt;/b&gt; &amp;nbsp;&lt;i&gt;(9 Controller classes)&lt;/i&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;controller.fleet&lt;/b&gt; (2) &amp;nbsp;|&amp;nbsp; &lt;b&gt;controller.zoning_rules&lt;/b&gt; (3) &amp;nbsp;|&amp;nbsp; &lt;b&gt;controller.booking&lt;/b&gt; (2) &amp;nbsp;|&amp;nbsp; &lt;b&gt;controller.enforcement&lt;/b&gt; (2)&lt;br&gt;&lt;i&gt;Responsibility: Coordinate use cases, invoke Domain logic, call DAOs to load/save entities.&lt;/i&gt;" vertex="1">
+          <mxGeometry x="183" y="376" width="590" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_ctrl_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=10;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="business.controller" vertex="1">
+          <mxGeometry x="183" y="352" width="210" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_dom_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=16;spacingRight=12;fontSize=9.4;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;«sub-layer»  Domain Model&lt;/b&gt; &amp;nbsp;&lt;i&gt;(14 Persistent Entity classes)&lt;/i&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;domain.fleet&lt;/b&gt; (3) &amp;nbsp;|&amp;nbsp; &lt;b&gt;domain.zoning_rules&lt;/b&gt; (6) &amp;nbsp;|&amp;nbsp; &lt;b&gt;domain.booking&lt;/b&gt; (2) &amp;nbsp;|&amp;nbsp; &lt;b&gt;domain.enforcement&lt;/b&gt; (3)&lt;br&gt;&lt;i&gt;Responsibility: Core entities, state transitions, validation &amp;amp; business rules. Zero UI or DB imports.&lt;/i&gt;" vertex="1">
+          <mxGeometry x="183" y="544" width="590" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_dom_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=middle;spacingLeft=10;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="business.domain" vertex="1">
+          <mxGeometry x="183" y="520" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_dao_body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=16;spacingRight=12;fontSize=9.4;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;«layer»  Data Access / Persistence Layer&lt;/b&gt; &amp;nbsp;&lt;i&gt;(10 DAO classes)&lt;/i&gt;&lt;br&gt;&lt;br&gt;Sub-packages: &amp;nbsp;&lt;b&gt;dataaccess.fleet&lt;/b&gt; (3) &amp;nbsp;|&amp;nbsp; &lt;b&gt;dataaccess.zoning_rules&lt;/b&gt; (3) &amp;nbsp;|&amp;nbsp; &lt;b&gt;dataaccess.booking&lt;/b&gt; (2) &amp;nbsp;|&amp;nbsp; &lt;b&gt;dataaccess.enforcement&lt;/b&gt; (2)&lt;br&gt;&lt;i&gt;Responsibility: Parameterized SQL / CRUD, JDBC connections, hydrate &amp;amp; persist Domain objects.&lt;/i&gt;" vertex="1">
+          <mxGeometry x="148" y="752" width="660" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_dao_tab" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=10;fontSize=10.5;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="com.smartcurb.dataaccess" vertex="1">
+          <mxGeometry x="148" y="728" width="250" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_e_l1_c" edge="1" parent="1" source="p2_l1_body" target="p2_ctrl_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;fontSize=9;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" value="«use»  (UI events → use-case operations)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_e_c_d" edge="1" parent="1" source="p2_ctrl_body" target="p2_dom_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;fontSize=9;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" value="«use»  (orchestrate entities &amp;amp; rules)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_e_c_dao" edge="1" parent="1" source="p2_ctrl_body" target="p2_dao_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.6;rounded=0;fontSize=9;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" value="«access»&lt;br&gt;(CRUD)">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="78" y="423" />
+              <mxPoint x="78" y="804" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_e_dao_d" edge="1" parent="1" source="p2_dao_body" target="p2_dom_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.5;rounded=0;fontSize=8.8;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.94;exitY=0.0;exitDx=0;exitDy=0;entryX=0.96;entryY=1.0;entryDx=0;entryDy=0;" value="«import»  (hydrate / persist entities)">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="768.4" y="694" />
+              <mxPoint x="749.4" y="694" />
+            </Array>
+            <mxPoint x="-112" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_u24" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0;darkOpacity2=0;size=12;fillColor=none;strokeColor=#000000;strokeWidth=1.1;dashed=1;dashPattern=4 3;fontSize=8.8;fontFamily=Helvetica;fontColor=#000000;align=center;verticalAlign=middle;" value="&lt;b&gt;«actor / trigger»&lt;/b&gt;&lt;br&gt;Automated Sensor /&lt;br&gt;System Event (U24)&lt;br&gt;&lt;i&gt;No UI View Class&lt;/i&gt;" vertex="1">
+          <mxGeometry x="868" y="404" width="185" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_e_u24" edge="1" parent="1" source="p2_u24" target="p2_ctrl_body" style="dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=7;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;fontSize=8.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.55;entryDx=0;entryDy=0;" value="triggers">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_forbid" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=top;spacingLeft=14;spacingRight=12;spacingTop=12;fontSize=9.2;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;Separation of Responsibilities — Prohibited Dependencies&lt;/b&gt;&lt;br&gt;&lt;br&gt;The following dependencies are &lt;b&gt;strictly forbidden&lt;/b&gt; by SmartCurb&#39;s three-layered architecture:&lt;br&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;b&gt;✕  presentation  -/→  business.domain&lt;/b&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Views cannot bypass Controllers to instantiate or mutate Domain entities.&lt;br&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;b&gt;✕  presentation  -/→  dataaccess&lt;/b&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Views contain zero SQL, JDBC, or DAO calls.&lt;br&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;b&gt;✕  business.domain  -/→  dataaccess&lt;/b&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Entities stay persistence-ignorant (zero DAO imports).&lt;br&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;b&gt;✕  dataaccess  -/→  business.controller  or  presentation&lt;/b&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;DAOs only persist/hydrate Domain objects; no orchestration or UI logic.&lt;br&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;b&gt;✕  business.controller  -/→  presentation&lt;/b&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Controllers return values/objects and never depend on UI widgets." vertex="1">
+          <mxGeometry x="868" y="108" width="584" height="272" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_rationale" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;align=left;verticalAlign=top;spacingLeft=14;spacingRight=12;spacingTop=12;fontSize=9.2;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;Sub-Package Cohesion Rationale (4 Vertical Modules)&lt;/b&gt;&lt;br&gt;&lt;br&gt;Each layer is partitioned into the same &lt;b&gt;4 feature-aligned sub-packages&lt;/b&gt; for traceability:&lt;br&gt;&lt;br&gt;• &lt;b&gt;fleet&lt;/b&gt; &lt;i&gt;(U07, U08, U29, U33)&lt;/i&gt; — Delivery company, driver, and vehicle lifecycle.&lt;br&gt;&lt;br&gt;• &lt;b&gt;zoning_rules&lt;/b&gt; &lt;i&gt;(U01–U04)&lt;/i&gt; — Curb infrastructure (Street, Zone) plus rule definitions &amp;amp; approvals (Rule, RuleVersion, TrafficPlanner, HeadOfTrafficPlanning). Grouped together to keep &lt;i&gt;Zone → Rule&lt;/i&gt;, &lt;i&gt;TrafficPlanner → RuleVersion&lt;/i&gt;, and &lt;i&gt;Rule.copyFor(Zone)&lt;/i&gt; acyclic.&lt;br&gt;&lt;br&gt;• &lt;b&gt;booking&lt;/b&gt; &lt;i&gt;(U09, U10)&lt;/i&gt; — One-off zone bookings &amp;amp; recurring delivery schedules.&lt;br&gt;&lt;br&gt;• &lt;b&gt;enforcement&lt;/b&gt; &lt;i&gt;(U11, U24)&lt;/i&gt; — Emergency overrides, sensor violations, &amp;amp; alerts (&lt;i&gt;Notification&lt;/i&gt; is also reused optionally by &lt;i&gt;RuleApprovalController&lt;/i&gt; for U04)." vertex="1">
+          <mxGeometry x="868" y="514" width="584" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_infra" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;dashed=1;dashPattern=5 3;align=left;verticalAlign=top;spacingLeft=14;spacingRight=12;spacingTop=10;fontSize=9.0;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;External Infrastructure &amp;amp; Cycle Disclosure&lt;/b&gt;&lt;br&gt;&lt;br&gt;• &lt;b&gt;dataaccess  --&amp;gt;  MySQL 8.0 / JDBC (mysql-connector-j)&lt;/b&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;Only Layer 3 (&lt;i&gt;dataaccess&lt;/i&gt;) references JDBC drivers, connection pooling,&lt;br&gt;&amp;nbsp;&amp;nbsp;or SQL dialect syntax. Layers 1 and 2 remain database-agnostic.&lt;br&gt;&lt;br&gt;• &lt;b&gt;Single intra-domain cycle in Final DCD:&lt;/b&gt; &lt;i&gt;domain.fleet ↔ domain.booking&lt;/i&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;(via &lt;i&gt;DeliveryCompany → RecurringSchedule&lt;/i&gt; &amp;amp; bidirectional &lt;i&gt;Booking — Driver / Vehicle&lt;/i&gt;)." vertex="1">
+          <mxGeometry x="868" y="746" width="584" height="128" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="smartcurb-pkg-matrix" name="3. Dependency Matrix">
+    <mxGraphModel dx="1520" dy="1270" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1520" pageHeight="1270" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p3_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=18;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="SmartCurb — Complete Inter-Package Dependency Matrix (Final DCD Traceability)" vertex="1">
+          <mxGeometry x="40" y="22" width="1440" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_sub" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=10;fontStyle=2;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="Every inter-package dependency below is derived strictly from the Final Design Class Diagram (44 classes, 12 selected use cases)." vertex="1">
+          <mxGeometry x="40" y="52" width="1440" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_hdr_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#000000;strokeWidth=1.1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;Source Package&lt;/b&gt;" vertex="1">
+          <mxGeometry x="40" y="86" width="205" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_hdr_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#000000;strokeWidth=1.1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;Target Package&lt;/b&gt;" vertex="1">
+          <mxGeometry x="245" y="86" width="205" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_hdr_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#000000;strokeWidth=1.1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;Stereotype&lt;/b&gt;" vertex="1">
+          <mxGeometry x="450" y="86" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_hdr_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#000000;strokeWidth=1.1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;Layer Boundary&lt;/b&gt;" vertex="1">
+          <mxGeometry x="560" y="86" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_hdr_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#000000;strokeWidth=1.1;align=left;verticalAlign=middle;spacingLeft=8;fontSize=9.5;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;Class-Level Traceability (Final DCD)&lt;/b&gt;" vertex="1">
+          <mxGeometry x="750" y="86" width="730" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_sec_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F0F0F0;strokeColor=#000000;strokeWidth=0.9;align=left;verticalAlign=middle;spacingLeft=8;fontSize=8.8;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;A. Layer 1 (Presentation) → Layer 2A (Application / Controller)  —  4 package dependencies&lt;/b&gt;" vertex="1">
+          <mxGeometry x="40" y="116" width="1440" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r0_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="view.fleet" vertex="1">
+          <mxGeometry x="40" y="138" width="205" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r0_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.fleet" vertex="1">
+          <mxGeometry x="245" y="138" width="205" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r0_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="138" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r0_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 1 → Layer 2A" vertex="1">
+          <mxGeometry x="560" y="138" width="190" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r0_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="RegisterVehicleView, RemoveVehicleView → VehicleController; RegisterDriverView, RemoveDriverView → DriverController" vertex="1">
+          <mxGeometry x="750" y="138" width="730" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r1_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="view.zoning_rules" vertex="1">
+          <mxGeometry x="40" y="172" width="205" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r1_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.zoning_rules" vertex="1">
+          <mxGeometry x="245" y="172" width="205" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r1_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="172" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r1_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 1 → Layer 2A" vertex="1">
+          <mxGeometry x="560" y="172" width="190" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r1_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="SetZoneView → ZoneController; CopyRulesView, SetRuleView → RuleController; ReviewRuleView → RuleApprovalController" vertex="1">
+          <mxGeometry x="750" y="172" width="730" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r2_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="view.booking" vertex="1">
+          <mxGeometry x="40" y="206" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r2_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.booking" vertex="1">
+          <mxGeometry x="245" y="206" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r2_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="206" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r2_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 1 → Layer 2A" vertex="1">
+          <mxGeometry x="560" y="206" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r2_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="BookZoneView → BookZoneController; RecurringBookingView → RecurringBookingController" vertex="1">
+          <mxGeometry x="750" y="206" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r3_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="view.enforcement" vertex="1">
+          <mxGeometry x="40" y="230" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r3_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.enforcement" vertex="1">
+          <mxGeometry x="245" y="230" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r3_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="230" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r3_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 1 → Layer 2A" vertex="1">
+          <mxGeometry x="560" y="230" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r3_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="EmptyZoneView → EmptyZoneController   (Note: U24 ViolationController has no UI View; sensor-triggered)" vertex="1">
+          <mxGeometry x="750" y="230" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_sec_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F0F0F0;strokeColor=#000000;strokeWidth=0.9;align=left;verticalAlign=middle;spacingLeft=8;fontSize=8.8;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;B. Layer 2A (Application / Controller) → Layer 2B (Domain Model)  —  10 package dependencies&lt;/b&gt;" vertex="1">
+          <mxGeometry x="40" y="254" width="1440" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r4_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.fleet" vertex="1">
+          <mxGeometry x="40" y="276" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r4_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.fleet" vertex="1">
+          <mxGeometry x="245" y="276" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r4_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="276" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r4_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="276" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r4_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="VehicleController → DeliveryCompany, Vehicle; DriverController → DeliveryCompany, Driver" vertex="1">
+          <mxGeometry x="750" y="276" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r5_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.zoning_rules" vertex="1">
+          <mxGeometry x="40" y="300" width="205" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r5_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.zoning_rules" vertex="1">
+          <mxGeometry x="245" y="300" width="205" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r5_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="300" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r5_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="300" width="190" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r5_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="ZoneController → Street, Zone, TrafficPlanner; RuleController → Zone, Rule, RuleVersion, TrafficPlanner; RuleApprovalController → RuleVersion, HeadOfTrafficPlanning" vertex="1">
+          <mxGeometry x="750" y="300" width="730" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r6_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.zoning_rules" vertex="1">
+          <mxGeometry x="40" y="334" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r6_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.enforcement" vertex="1">
+          <mxGeometry x="245" y="334" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r6_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use» (opt.)" vertex="1">
+          <mxGeometry x="450" y="334" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r6_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="334" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r6_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="RuleApprovalController → Notification (optional U04 rule-decision alert)" vertex="1">
+          <mxGeometry x="750" y="334" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r7_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.booking" vertex="1">
+          <mxGeometry x="40" y="358" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r7_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.booking" vertex="1">
+          <mxGeometry x="245" y="358" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r7_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="358" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r7_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="358" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r7_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="BookZoneController → Booking; RecurringBookingController → RecurringSchedule, Booking" vertex="1">
+          <mxGeometry x="750" y="358" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r8_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.booking" vertex="1">
+          <mxGeometry x="40" y="382" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r8_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.fleet" vertex="1">
+          <mxGeometry x="245" y="382" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r8_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="382" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r8_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="382" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r8_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="BookZoneController → Driver, Vehicle; RecurringBookingController → DeliveryCompany" vertex="1">
+          <mxGeometry x="750" y="382" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r9_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.booking" vertex="1">
+          <mxGeometry x="40" y="406" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r9_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.zoning_rules" vertex="1">
+          <mxGeometry x="245" y="406" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r9_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="406" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r9_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="406" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r9_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="BookZoneController → Zone; RecurringBookingController → Zone" vertex="1">
+          <mxGeometry x="750" y="406" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r10_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.enforcement" vertex="1">
+          <mxGeometry x="40" y="430" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r10_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.enforcement" vertex="1">
+          <mxGeometry x="245" y="430" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r10_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="430" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r10_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="430" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r10_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="EmptyZoneController → EmergencyOverride, Notification; ViolationController → Violation" vertex="1">
+          <mxGeometry x="750" y="430" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r11_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.enforcement" vertex="1">
+          <mxGeometry x="40" y="454" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r11_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.booking" vertex="1">
+          <mxGeometry x="245" y="454" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r11_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="454" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r11_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="454" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r11_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="EmptyZoneController → Booking; ViolationController → Booking" vertex="1">
+          <mxGeometry x="750" y="454" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r12_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.enforcement" vertex="1">
+          <mxGeometry x="40" y="478" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r12_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.zoning_rules" vertex="1">
+          <mxGeometry x="245" y="478" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r12_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="478" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r12_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="478" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r12_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="EmptyZoneController → Zone; ViolationController → Zone" vertex="1">
+          <mxGeometry x="750" y="478" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r13_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.enforcement" vertex="1">
+          <mxGeometry x="40" y="502" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r13_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.fleet" vertex="1">
+          <mxGeometry x="245" y="502" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r13_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="502" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r13_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="502" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r13_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="ViolationController → Vehicle" vertex="1">
+          <mxGeometry x="750" y="502" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_sec_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F0F0F0;strokeColor=#000000;strokeWidth=0.9;align=left;verticalAlign=middle;spacingLeft=8;fontSize=8.8;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;C. Layer 2A (Application / Controller) → Layer 3 (Data Access)  —  11 package dependencies&lt;/b&gt;" vertex="1">
+          <mxGeometry x="40" y="526" width="1440" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r14_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.fleet" vertex="1">
+          <mxGeometry x="40" y="548" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r14_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.fleet" vertex="1">
+          <mxGeometry x="245" y="548" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r14_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«access»" vertex="1">
+          <mxGeometry x="450" y="548" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r14_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 3" vertex="1">
+          <mxGeometry x="560" y="548" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r14_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="VehicleController → CompanyDAO, VehicleDAO; DriverController → CompanyDAO, DriverDAO" vertex="1">
+          <mxGeometry x="750" y="548" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r15_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.fleet" vertex="1">
+          <mxGeometry x="40" y="572" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r15_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.booking" vertex="1">
+          <mxGeometry x="245" y="572" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r15_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«access»" vertex="1">
+          <mxGeometry x="450" y="572" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r15_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 3" vertex="1">
+          <mxGeometry x="560" y="572" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r15_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="VehicleController → BookingDAO; DriverController → BookingDAO (upcoming booking checks)" vertex="1">
+          <mxGeometry x="750" y="572" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r16_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.zoning_rules" vertex="1">
+          <mxGeometry x="40" y="596" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r16_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.zoning_rules" vertex="1">
+          <mxGeometry x="245" y="596" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r16_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«access»" vertex="1">
+          <mxGeometry x="450" y="596" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r16_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 3" vertex="1">
+          <mxGeometry x="560" y="596" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r16_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="ZoneController → StreetDAO, ZoneDAO; RuleController → ZoneDAO, RuleDAO; RuleApprovalController → RuleDAO" vertex="1">
+          <mxGeometry x="750" y="596" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r17_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.zoning_rules" vertex="1">
+          <mxGeometry x="40" y="620" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r17_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.enforcement" vertex="1">
+          <mxGeometry x="245" y="620" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r17_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«access» (opt.)" vertex="1">
+          <mxGeometry x="450" y="620" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r17_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 3" vertex="1">
+          <mxGeometry x="560" y="620" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r17_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="RuleApprovalController → NotificationDAO (optional U04 rule-decision alert)" vertex="1">
+          <mxGeometry x="750" y="620" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r18_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.booking" vertex="1">
+          <mxGeometry x="40" y="644" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r18_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.booking" vertex="1">
+          <mxGeometry x="245" y="644" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r18_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«access»" vertex="1">
+          <mxGeometry x="450" y="644" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r18_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 3" vertex="1">
+          <mxGeometry x="560" y="644" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r18_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="BookZoneController → BookingDAO; RecurringBookingController → ScheduleDAO, BookingDAO" vertex="1">
+          <mxGeometry x="750" y="644" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r19_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.booking" vertex="1">
+          <mxGeometry x="40" y="668" width="205" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r19_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.fleet" vertex="1">
+          <mxGeometry x="245" y="668" width="205" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r19_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«access»" vertex="1">
+          <mxGeometry x="450" y="668" width="110" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r19_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 3" vertex="1">
+          <mxGeometry x="560" y="668" width="190" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r19_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="BookZoneController → DriverDAO, VehicleDAO; RecurringBookingController → CompanyDAO, DriverDAO, VehicleDAO" vertex="1">
+          <mxGeometry x="750" y="668" width="730" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r20_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.booking" vertex="1">
+          <mxGeometry x="40" y="702" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r20_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.zoning_rules" vertex="1">
+          <mxGeometry x="245" y="702" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r20_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«access»" vertex="1">
+          <mxGeometry x="450" y="702" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r20_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 3" vertex="1">
+          <mxGeometry x="560" y="702" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r20_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="BookZoneController → ZoneDAO; RecurringBookingController → ZoneDAO" vertex="1">
+          <mxGeometry x="750" y="702" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r21_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.enforcement" vertex="1">
+          <mxGeometry x="40" y="726" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r21_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.enforcement" vertex="1">
+          <mxGeometry x="245" y="726" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r21_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«access»" vertex="1">
+          <mxGeometry x="450" y="726" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r21_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 3" vertex="1">
+          <mxGeometry x="560" y="726" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r21_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="EmptyZoneController → NotificationDAO; ViolationController → ViolationDAO" vertex="1">
+          <mxGeometry x="750" y="726" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r22_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.enforcement" vertex="1">
+          <mxGeometry x="40" y="750" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r22_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.booking" vertex="1">
+          <mxGeometry x="245" y="750" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r22_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«access»" vertex="1">
+          <mxGeometry x="450" y="750" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r22_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 3" vertex="1">
+          <mxGeometry x="560" y="750" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r22_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="EmptyZoneController → BookingDAO; ViolationController → BookingDAO" vertex="1">
+          <mxGeometry x="750" y="750" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r23_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.enforcement" vertex="1">
+          <mxGeometry x="40" y="774" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r23_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.zoning_rules" vertex="1">
+          <mxGeometry x="245" y="774" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r23_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«access»" vertex="1">
+          <mxGeometry x="450" y="774" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r23_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 3" vertex="1">
+          <mxGeometry x="560" y="774" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r23_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="EmptyZoneController → ZoneDAO; ViolationController → ZoneDAO" vertex="1">
+          <mxGeometry x="750" y="774" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r24_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="controller.enforcement" vertex="1">
+          <mxGeometry x="40" y="798" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r24_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.fleet" vertex="1">
+          <mxGeometry x="245" y="798" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r24_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«access»" vertex="1">
+          <mxGeometry x="450" y="798" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r24_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 2A → Layer 3" vertex="1">
+          <mxGeometry x="560" y="798" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r24_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="ViolationController → VehicleDAO" vertex="1">
+          <mxGeometry x="750" y="798" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_sec_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F0F0F0;strokeColor=#000000;strokeWidth=0.9;align=left;verticalAlign=middle;spacingLeft=8;fontSize=8.8;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;D. Intra-Layer 2B (Domain → Domain)  —  6 directed dependencies (incl. 1 bidirectional pair)&lt;/b&gt;" vertex="1">
+          <mxGeometry x="40" y="822" width="1440" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r25_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.booking" vertex="1">
+          <mxGeometry x="40" y="844" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r25_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.fleet" vertex="1">
+          <mxGeometry x="245" y="844" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r25_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="844" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r25_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Intra-Layer 2B" vertex="1">
+          <mxGeometry x="560" y="844" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r25_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Booking — Driver, Vehicle (bidir.); RecurringSchedule → DeliveryCompany, Driver, Vehicle" vertex="1">
+          <mxGeometry x="750" y="844" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r26_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.fleet" vertex="1">
+          <mxGeometry x="40" y="868" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r26_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.booking" vertex="1">
+          <mxGeometry x="245" y="868" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r26_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use» (bidir.*)" vertex="1">
+          <mxGeometry x="450" y="868" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r26_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Intra-Layer 2B" vertex="1">
+          <mxGeometry x="560" y="868" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r26_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="DeliveryCompany → RecurringSchedule; Driver — Booking; Vehicle — Booking  (*cycle noted from Final DCD)" vertex="1">
+          <mxGeometry x="750" y="868" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r27_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.booking" vertex="1">
+          <mxGeometry x="40" y="892" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r27_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.zoning_rules" vertex="1">
+          <mxGeometry x="245" y="892" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r27_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="892" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r27_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Intra-Layer 2B" vertex="1">
+          <mxGeometry x="560" y="892" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r27_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Booking → Zone; RecurringSchedule → Zone" vertex="1">
+          <mxGeometry x="750" y="892" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r28_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.enforcement" vertex="1">
+          <mxGeometry x="40" y="916" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r28_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.booking" vertex="1">
+          <mxGeometry x="245" y="916" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r28_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="916" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r28_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Intra-Layer 2B" vertex="1">
+          <mxGeometry x="560" y="916" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r28_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Violation → Booking" vertex="1">
+          <mxGeometry x="750" y="916" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r29_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.enforcement" vertex="1">
+          <mxGeometry x="40" y="940" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r29_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.zoning_rules" vertex="1">
+          <mxGeometry x="245" y="940" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r29_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="940" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r29_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Intra-Layer 2B" vertex="1">
+          <mxGeometry x="560" y="940" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r29_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="EmergencyOverride → Zone; Violation → Zone; Notification → Zone, TrafficPlanner, RuleVersion" vertex="1">
+          <mxGeometry x="750" y="940" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r30_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.enforcement" vertex="1">
+          <mxGeometry x="40" y="964" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r30_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.fleet" vertex="1">
+          <mxGeometry x="245" y="964" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r30_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="964" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r30_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Intra-Layer 2B" vertex="1">
+          <mxGeometry x="560" y="964" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r30_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Notification → Driver; Violation → Vehicle" vertex="1">
+          <mxGeometry x="750" y="964" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_sec_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F0F0F0;strokeColor=#000000;strokeWidth=0.9;align=left;verticalAlign=middle;spacingLeft=8;fontSize=8.8;fontFamily=Helvetica;fontColor=#000000;" value="&lt;b&gt;E. Layer 3 (Data Access) → Layer 2B (Domain Model)  —  5 package dependencies&lt;/b&gt;" vertex="1">
+          <mxGeometry x="40" y="988" width="1440" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r31_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.fleet" vertex="1">
+          <mxGeometry x="40" y="1010" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r31_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.fleet" vertex="1">
+          <mxGeometry x="245" y="1010" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r31_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«import»" vertex="1">
+          <mxGeometry x="450" y="1010" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r31_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 3 → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="1010" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r31_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="CompanyDAO → DeliveryCompany; DriverDAO → Driver; VehicleDAO → Vehicle" vertex="1">
+          <mxGeometry x="750" y="1010" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r32_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.zoning_rules" vertex="1">
+          <mxGeometry x="40" y="1034" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r32_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.zoning_rules" vertex="1">
+          <mxGeometry x="245" y="1034" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r32_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«import»" vertex="1">
+          <mxGeometry x="450" y="1034" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r32_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 3 → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="1034" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r32_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="StreetDAO → Street; ZoneDAO → Zone; RuleDAO → Rule, RuleVersion" vertex="1">
+          <mxGeometry x="750" y="1034" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r33_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.zoning_rules" vertex="1">
+          <mxGeometry x="40" y="1058" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r33_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.enforcement" vertex="1">
+          <mxGeometry x="245" y="1058" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r33_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«use»" vertex="1">
+          <mxGeometry x="450" y="1058" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r33_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 3 → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="1058" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r33_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="ZoneDAO.saveEmergencyOverride(o: EmergencyOverride)" vertex="1">
+          <mxGeometry x="750" y="1058" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r34_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.booking" vertex="1">
+          <mxGeometry x="40" y="1082" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r34_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.booking" vertex="1">
+          <mxGeometry x="245" y="1082" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r34_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«import»" vertex="1">
+          <mxGeometry x="450" y="1082" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r34_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 3 → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="1082" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r34_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="ScheduleDAO → RecurringSchedule; BookingDAO → Booking" vertex="1">
+          <mxGeometry x="750" y="1082" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r35_c0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="dataaccess.enforcement" vertex="1">
+          <mxGeometry x="40" y="1106" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r35_c1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="domain.enforcement" vertex="1">
+          <mxGeometry x="245" y="1106" width="205" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r35_c2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=center;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="«import»" vertex="1">
+          <mxGeometry x="450" y="1106" width="110" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r35_c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="Layer 3 → Layer 2B" vertex="1">
+          <mxGeometry x="560" y="1106" width="190" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_r35_c4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#000000;strokeWidth=0.65;align=left;verticalAlign=middle;spacingLeft=7;spacingRight=5;fontSize=8.4;fontFamily=Helvetica;fontColor=#000000;" value="ViolationDAO → Violation; NotificationDAO → Notification" vertex="1">
+          <mxGeometry x="750" y="1106" width="730" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_foot" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;spacingRight=4;fontSize=9.5;fontStyle=0;fontFamily=Helvetica;fontColor=#000000;whiteSpace=wrap;" value="&lt;b&gt;Total inter-package dependencies: 36&lt;/b&gt;  (4 Presentation→Controller, 10 Controller→Domain, 11 Controller→DataAccess, 6 Domain→Domain incl. 1 bidirectional pair, 5 DataAccess→Domain)  |  &lt;b&gt;Zero forbidden-layer violations.&lt;/b&gt;" vertex="1">
+          <mxGeometry x="40" y="1140" width="1440" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

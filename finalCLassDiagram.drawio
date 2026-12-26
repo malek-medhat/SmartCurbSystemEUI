@@ -1,0 +1,716 @@
+<mxfile host="app.diagrams.net" agent="SmartCurbUML">
+  <diagram id="final-dcd-12uc" name="1. Final DCD (12 UCs - 3 Layer)">
+    <mxGraphModel dx="2500" dy="1958" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="2190" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="band_view_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1. PRESENTATION / VIEW LAYER&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="380" x="42" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="band_ctrl_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="2. APPLICATION / CONTROLLER LAYER&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="440" x="42" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="band_dom_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="3. DOMAIN LAYER&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="660" x="42" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="band_dao_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=2;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="4. DATA ACCESS LAYER&amp;nbsp;" vertex="1">
+          <mxGeometry height="20" width="580" x="42" y="1592" as="geometry" />
+        </mxCell>
+        <mxCell id="v_reg_veh" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;view&amp;gt;&lt;div&gt;RegisterVehicleView (U07)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="195" x="65" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="v_reg_veh_m" parent="v_reg_veh" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ showForm(): void&lt;br&gt;+ collectVehicleInput(): void&lt;br&gt;+ showConfirmation(id: String): void&lt;br&gt;+ showError(msg: String): void" vertex="1">
+          <mxGeometry height="86" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_rem_veh" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;view&amp;gt;&lt;div&gt;RemoveVehicleView (U33)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="195" x="290" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="v_rem_veh_m" parent="v_rem_veh" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ showActiveVehicles(list): void&lt;br&gt;+ confirmRemoval(): boolean&lt;br&gt;+ showResult(msg: String): void&lt;br&gt;+ showError(msg: String): void" vertex="1">
+          <mxGeometry height="86" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_reg_drv" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;view&amp;gt;&lt;div&gt;RegisterDriverView (U08)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="195" x="485" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="v_reg_drv_m" parent="v_reg_drv" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ showForm(): void&lt;br&gt;+ collectDriverInput(): void&lt;br&gt;+ showConfirmation(id: String): void&lt;br&gt;+ showError(msg: String): void" vertex="1">
+          <mxGeometry height="86" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_rem_drv" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;view&amp;gt;&lt;div&gt;RemoveDriverView (U29)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="195" x="700" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="v_rem_drv_m" parent="v_rem_drv" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ showActiveDrivers(list): void&lt;br&gt;+ confirmRemoval(): boolean&lt;br&gt;+ showResult(msg: String): void&lt;br&gt;+ showError(msg: String): void" vertex="1">
+          <mxGeometry height="86" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_set_zone" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;view&amp;gt;&lt;div&gt;SetZoneView (U01)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="195" x="920" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="v_set_zone_m" parent="v_set_zone" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ enterZone(...): void&lt;br&gt;+ zoneCreated(zoneId: String): void&lt;br&gt;+ showConfirmation(id: String): void&lt;br&gt;+ showError(msg: String): void" vertex="1">
+          <mxGeometry height="86" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_copy_rule" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;view&amp;gt;&lt;div&gt;CopyRulesView (U02)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="195" x="1145" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="v_copy_rule_m" parent="v_copy_rule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ selectStreets(src, targets): void&lt;br&gt;+ copyFinished(n: int, skip): void&lt;br&gt;+ showSummary(n: int, skip): void&lt;br&gt;+ showError(msg: String): void" vertex="1">
+          <mxGeometry height="86" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_set_rule" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;view&amp;gt;&lt;div&gt;SetRuleView (U03)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="195" x="1355" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="v_set_rule_m" parent="v_set_rule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ enterRule(...): void&lt;br&gt;+ ruleSubmitted(id, ver, st): void&lt;br&gt;+ showRuleStatus(id, ver, st): void&lt;br&gt;+ showError(msg: String): void" vertex="1">
+          <mxGeometry height="86" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_rev_rule" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;view&amp;gt;&lt;div&gt;ReviewRuleView (U04)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="195" x="1565" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="v_rev_rule_m" parent="v_rev_rule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ openPendingChanges(): void&lt;br&gt;+ showPendingRuleList(list): void&lt;br&gt;+ reviewRuleChange(id, dec, c): void&lt;br&gt;+ showDecisionConfirmation(...): void" vertex="1">
+          <mxGeometry height="86" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_book" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;view&amp;gt;&lt;div&gt;BookZoneView (U09)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="195" x="1810" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="v_book_m" parent="v_book" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ displayAvailableZones(zones): void&lt;br&gt;+ displayBookingSummary(b): void&lt;br&gt;+ displayError(msg: String): void" vertex="1">
+          <mxGeometry height="86" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_sched" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;view&amp;gt;&lt;div&gt;RecurringBookingView (U10)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="195" x="2020" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="v_sched_m" parent="v_sched" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ displayScheduleResult(s, n): void&lt;br&gt;+ displayConflicts(dates): void&lt;br&gt;+ displayError(msg: String): void" vertex="1">
+          <mxGeometry height="86" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="v_empty" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;view&amp;gt;&lt;div&gt;EmptyZoneView (U11)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="195" x="2230" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="v_empty_m" parent="v_empty" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ displayZoneEmptied(id, n): void&lt;br&gt;+ showConfirmation(id, n): void&lt;br&gt;+ displayError(msg: String): void" vertex="1">
+          <mxGeometry height="86" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n_u24" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0;darkOpacity2=0;size=14;fillColor=none;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=10;fontFamily=Helvetica;align=center;verticalAlign=middle;" value="U24: Issue Violation&lt;br&gt;&lt;br&gt;Automated Sensor /&lt;br&gt;System Event Trigger&lt;br&gt;(No UI View Class)" vertex="1">
+          <mxGeometry height="110" width="195" x="2445" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c_veh" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;br&gt;VehicleController (U07, U33)" vertex="1">
+          <mxGeometry height="156" width="385" x="75" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="c_veh_m" parent="c_veh" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=8;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ registerVehicle(companyId: String, plate: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;length: double, type: String): Vehicle&lt;br&gt;+ getVehicles(companyId: String): List&amp;lt;Vehicle&amp;gt;&lt;br&gt;+ removeVehicle(vehicleId: String): boolean" vertex="1">
+          <mxGeometry height="120" width="385" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_drv" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;br&gt;DriverController (U08, U29)" vertex="1">
+          <mxGeometry height="156" width="385" x="495" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="c_drv_m" parent="c_drv" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=8;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ registerDriver(companyId: String, name: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;licenseNo: String): Driver&lt;br&gt;+ getDrivers(companyId: String): List&amp;lt;Driver&amp;gt;&lt;br&gt;+ removeDriver(driverId: String): boolean" vertex="1">
+          <mxGeometry height="120" width="385" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_zone" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;br&gt;ZoneController (U01)" vertex="1">
+          <mxGeometry height="156" width="220" x="920" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="c_zone_m" parent="c_zone" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=8;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ createZone(streetId: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;zoneNumber: String, length: double,&lt;br&gt;&amp;nbsp;&amp;nbsp;zoneType: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;location: String): Zone" vertex="1">
+          <mxGeometry height="120" width="220" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_rule" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;br&gt;RuleController (U02, U03)" vertex="1">
+          <mxGeometry height="156" width="380" x="1155" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="c_rule_m" parent="c_rule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=8;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ createRule(zoneId: String, allowedUse: String, days: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;startTime: LocalTime, endTime: LocalTime,&lt;br&gt;&amp;nbsp;&amp;nbsp;price: double, plannerId: String): RuleVersion&lt;br&gt;+ copyRules(sourceStreetId: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;targetStreetIds: List&amp;lt;String&amp;gt;, plannerId: String): int" vertex="1">
+          <mxGeometry height="120" width="380" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_appr" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;br&gt;RuleApprovalController (U04)" vertex="1">
+          <mxGeometry height="156" width="235" x="1550" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="c_appr_m" parent="c_appr" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=8;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ getPendingRuleChanges():&lt;br&gt;&amp;nbsp;&amp;nbsp;List&amp;lt;RuleVersion&amp;gt;&lt;br&gt;+ decideRuleChange(ruleVersionId: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;decision: String, comments: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;headId: String): RuleVersion" vertex="1">
+          <mxGeometry height="120" width="235" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_book" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;br&gt;BookZoneController (U09)" vertex="1">
+          <mxGeometry height="156" width="205" x="1805" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="c_book_m" parent="c_book" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=8;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ searchZones(loc: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;start: LocalDateTime,&lt;br&gt;&amp;nbsp;&amp;nbsp;mins: int): List&amp;lt;Zone&amp;gt;&lt;br&gt;+ createBooking(driverId, vehicleId,&lt;br&gt;&amp;nbsp;&amp;nbsp;zoneId, start, mins): Booking&lt;br&gt;+ confirmArrival(id: String): boolean" vertex="1">
+          <mxGeometry height="120" width="205" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_sched" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;br&gt;RecurringBookingController (U10)" vertex="1">
+          <mxGeometry height="156" width="210" x="2020" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="c_sched_m" parent="c_sched" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=8;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ createRecurringSchedule(compId,&lt;br&gt;&amp;nbsp;&amp;nbsp;drvId, vehId, zoneId, days,&lt;br&gt;&amp;nbsp;&amp;nbsp;startTime, mins, startDate,&lt;br&gt;&amp;nbsp;&amp;nbsp;endDate): RecurringSchedule&lt;br&gt;+ checkDateAvailability(zoneId,&lt;br&gt;&amp;nbsp;&amp;nbsp;date, startTime, mins, len): boolean" vertex="1">
+          <mxGeometry height="120" width="210" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_empty" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;br&gt;EmptyZoneController (U11)" vertex="1">
+          <mxGeometry height="156" width="195" x="2240" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="c_empty_m" parent="c_empty" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=8;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ emptyZone(zoneId: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;authorityId: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;reason: String): void&lt;br&gt;+ verifyAuthority(id: String): boolean" vertex="1">
+          <mxGeometry height="120" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c_viol" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;br&gt;ViolationController (U24)" vertex="1">
+          <mxGeometry height="156" width="195" x="2445" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="c_viol_m" parent="c_viol" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=8;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ processDetectionEvent(zoneId,&lt;br&gt;&amp;nbsp;&amp;nbsp;plate, at): Violation&lt;br&gt;+ isAuthorizedStay(zoneId,&lt;br&gt;&amp;nbsp;&amp;nbsp;plate, at): boolean" vertex="1">
+          <mxGeometry height="120" width="195" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vrv_cv" edge="1" parent="1" source="v_reg_veh" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.227;entryY=0;entryDx=0;entryDy=0;" target="c_veh">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vrmv_cv" edge="1" parent="1" source="v_rem_veh" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.773;entryY=0;entryDx=0;entryDy=0;" target="c_veh">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vrd_cd" edge="1" parent="1" source="v_reg_drv" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.227;entryY=0;entryDx=0;entryDy=0;" target="c_drv">
+          <mxGeometry relative="1" x="-0.2247" as="geometry">
+            <Array as="points">
+              <mxPoint x="582.5" y="317" />
+              <mxPoint x="600" y="317" />
+              <mxPoint x="600" y="378" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_vrmd_cd" edge="1" parent="1" source="v_rem_drv" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.773;entryY=0;entryDx=0;entryDy=0;" target="c_drv">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vsz_cz" edge="1" parent="1" source="v_set_zone" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.511;entryY=0;entryDx=0;entryDy=0;" target="c_zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vcr_cr" edge="1" parent="1" source="v_copy_rule" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.23;entryY=0;entryDx=0;entryDy=0;" target="c_rule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vsr_cr" edge="1" parent="1" source="v_set_rule" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.783;entryY=0;entryDx=0;entryDy=0;" target="c_rule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vrr_ca" edge="1" parent="1" source="v_rev_rule" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.479;entryY=0;entryDx=0;entryDy=0;" target="c_appr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vb_cb" edge="1" parent="1" source="v_book" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c_book">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vs_cs" edge="1" parent="1" source="v_sched" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.464;entryY=0;entryDx=0;entryDy=0;" target="c_sched">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ve_ce" edge="1" parent="1" source="v_empty" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.449;entryY=0;entryDx=0;entryDy=0;" target="c_empty">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_nu_cv" edge="1" parent="1" source="n_u24" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;fontSize=9;fontColor=#000000;fontFamily=Helvetica;labelBackgroundColor=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.474;entryY=0;entryDx=0;entryDy=0;" target="c_viol" value="triggers">
+          <mxGeometry relative="1" x="0.05" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="d_company" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="DeliveryCompany" vertex="1">
+          <mxGeometry height="196" width="280" x="65" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="d_company_a" parent="d_company" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- companyId: String {key}&lt;br&gt;- name: String&lt;br&gt;- peakCapRatio: double = 0.40" vertex="1">
+          <mxGeometry height="54" width="280" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_company_sep" parent="d_company" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="280" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="d_company_m" parent="d_company" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ getCompanyId(): String&lt;br&gt;+ getName(): String&lt;br&gt;+ getPeakCapRatio(): double&lt;br&gt;+ isWithinPeakCap(booked: double, total: double): boolean&lt;br&gt;+ addVehicle(vehicle: Vehicle): void&lt;br&gt;+ addDriver(driver: Driver): void" vertex="1">
+          <mxGeometry height="106" width="280" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="d_driver" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="Driver" vertex="1">
+          <mxGeometry height="240" width="260" x="430" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="d_driver_a" parent="d_driver" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- driverId: String {key}&lt;br&gt;- licenseNo: String {unique}&lt;br&gt;- name: String&lt;br&gt;- status: String = &amp;quot;ACTIVE&amp;quot;" vertex="1">
+          <mxGeometry height="68" width="260" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_driver_sep" parent="d_driver" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="260" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="d_driver_m" parent="d_driver" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; Driver(name: String, licenseNo: String)&lt;br&gt;+ validate(): boolean&lt;br&gt;+ deactivate(): void&lt;br&gt;+ isActive(): boolean&lt;br&gt;+ getDriverId(): String&lt;br&gt;+ getName(): String&lt;br&gt;+ getLicenseNo(): String&lt;br&gt;+ getStatus(): String" vertex="1">
+          <mxGeometry height="136" width="260" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="d_vehicle" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="Vehicle" vertex="1">
+          <mxGeometry height="268" width="290" x="770" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="d_vehicle_a" parent="d_vehicle" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- vehicleId: String {key}&lt;br&gt;- licensePlate: String {unique}&lt;br&gt;- lengthMeters: double&lt;br&gt;- vehicleType: String&lt;br&gt;- status: String = &amp;quot;ACTIVE&amp;quot;" vertex="1">
+          <mxGeometry height="82" width="290" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_vehicle_sep" parent="d_vehicle" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="290" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="d_vehicle_m" parent="d_vehicle" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; Vehicle(plate: String, len: double, type: String)&lt;br&gt;+ validate(): boolean&lt;br&gt;+ deactivate(): void&lt;br&gt;+ isActive(): boolean&lt;br&gt;+ getVehicleId(): String&lt;br&gt;+ getLicensePlate(): String&lt;br&gt;+ getLengthMeters(): double&lt;br&gt;+ getVehicleType(): String&lt;br&gt;+ getStatus(): String" vertex="1">
+          <mxGeometry height="150" width="290" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="d_street" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="Street" vertex="1">
+          <mxGeometry height="168" width="230" x="1127.5" y="746" as="geometry" />
+        </mxCell>
+        <mxCell id="d_street_sep" parent="d_street" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="230" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_street_a" parent="d_street" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- streetId: String {key}&lt;br&gt;- streetName: String {unique}&lt;br&gt;- district: String" vertex="1">
+          <mxGeometry height="54" width="230" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="d_street_m" parent="d_street" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ addZone(zone: Zone): void&lt;br&gt;+ getStreetId(): String&lt;br&gt;+ getStreetName(): String&lt;br&gt;+ getDistrict(): String" vertex="1">
+          <mxGeometry height="78" width="230" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="d_zone" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="Zone" vertex="1">
+          <mxGeometry height="360" width="335" x="1520" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="d_zone_a" parent="d_zone" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- zoneId: String {key}&lt;br&gt;- zoneNumber: String&lt;br&gt;- location: String&lt;br&gt;- zoneType: String&lt;br&gt;- totalLengthMeters: double&lt;br&gt;- freeMeters: double&lt;br&gt;- hourlyRate: double&lt;br&gt;- status: String = &amp;quot;AVAILABLE&amp;quot;" vertex="1">
+          <mxGeometry height="122" width="335" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_zone_sep" parent="d_zone" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="335" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="d_zone_m" parent="d_zone" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; Zone(num: String, len: double, type: String, loc: String)&lt;br&gt;+ validate(): boolean&lt;br&gt;+ allowsUse(allowedUse: String): boolean&lt;br&gt;+ hasAvailableSpace(len: double): boolean&lt;br&gt;+ reserveMeters(len: double): void&lt;br&gt;+ releaseMeters(len: double): void&lt;br&gt;+ lockForEmergency(reason: String): void&lt;br&gt;+ calculateFee(durationMins: int): double&lt;br&gt;+ getZoneId(): String&lt;br&gt;+ getZoneNumber(): String&lt;br&gt;+ getZoneType(): String&lt;br&gt;+ getStatus(): String" vertex="1">
+          <mxGeometry height="202" width="335" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="d_planner" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="TrafficPlanner" vertex="1">
+          <mxGeometry height="128" width="220" x="1940" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="d_planner_a" parent="d_planner" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- plannerId: String {key}&lt;br&gt;- name: String" vertex="1">
+          <mxGeometry height="42" width="220" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_planner_sep" parent="d_planner" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="220" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="d_planner_m" parent="d_planner" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ getPlannerId(): String&lt;br&gt;+ getName(): String" vertex="1">
+          <mxGeometry height="50" width="220" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="d_head" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="HeadOfTrafficPlanning" vertex="1">
+          <mxGeometry height="128" width="240" x="2280" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="d_head_a" parent="d_head" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- headId: String {key}&lt;br&gt;- name: String" vertex="1">
+          <mxGeometry height="42" width="240" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_head_sep" parent="d_head" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="d_head_m" parent="d_head" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ getHeadId(): String&lt;br&gt;+ getName(): String" vertex="1">
+          <mxGeometry height="50" width="240" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="d_sched" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="RecurringSchedule" vertex="1">
+          <mxGeometry height="262" width="320" x="70" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="d_sched_a" parent="d_sched" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- scheduleId: String {key}&lt;br&gt;- repeatDays: List&amp;lt;String&amp;gt;&lt;br&gt;- startTime: LocalTime&lt;br&gt;- durationMins: int&lt;br&gt;- startDate: LocalDate&lt;br&gt;- endDate: LocalDate&lt;br&gt;- status: String" vertex="1">
+          <mxGeometry height="110" width="320" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_sched_sep" parent="d_sched" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="320" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="d_sched_m" parent="d_sched" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; RecurringSchedule(comp, drv, veh, z,&lt;br&gt;&amp;nbsp;&amp;nbsp;days, startTime, mins, startDate, endDate)&lt;br&gt;+ generateOccurrenceDates(): List&amp;lt;LocalDate&amp;gt;&lt;br&gt;+ addBooking(booking: Booking): void&lt;br&gt;+ updateStatus(status: String): void" vertex="1">
+          <mxGeometry height="116" width="320" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="d_booking" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="Booking" vertex="1">
+          <mxGeometry height="256" width="310" x="460" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="d_booking_a" parent="d_booking" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- bookingId: String {key}&lt;br&gt;- startTime: LocalDateTime&lt;br&gt;- durationMins: int&lt;br&gt;- gracePeriodMins: int = 5&lt;br&gt;- fee: double&lt;br&gt;- status: String" vertex="1">
+          <mxGeometry height="96" width="310" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_booking_sep" parent="d_booking" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="310" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="d_booking_m" parent="d_booking" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; Booking(drv: Driver, veh: Vehicle,&lt;br&gt;&amp;nbsp;&amp;nbsp;z: Zone, start: LocalDateTime, mins: int)&lt;br&gt;+ isWithinGracePeriod(at: LocalDateTime): boolean&lt;br&gt;+ isActiveAt(at: LocalDateTime): boolean&lt;br&gt;+ cancelForEmergency(): void&lt;br&gt;+ getVehicleLength(): double&lt;br&gt;+ getStatus(): String" vertex="1">
+          <mxGeometry height="124" width="310" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="d_override" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="EmergencyOverride" vertex="1">
+          <mxGeometry height="202" width="270" x="846" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="d_override_a" parent="d_override" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- overrideId: String {key}&lt;br&gt;- authorityId: String&lt;br&gt;- reason: String&lt;br&gt;- startTime: LocalDateTime&lt;br&gt;- isActive: boolean = true" vertex="1">
+          <mxGeometry height="82" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_override_sep" parent="d_override" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="270" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="d_override_m" parent="d_override" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; EmergencyOverride(z: Zone,&lt;br&gt;&amp;nbsp;&amp;nbsp;authId: String, reason: String)&lt;br&gt;+ deactivate(): void&lt;br&gt;+ isActive(): boolean" vertex="1">
+          <mxGeometry height="84" width="270" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="d_notif" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="Notification" vertex="1">
+          <mxGeometry height="232" width="300" x="1210" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="d_notif_a" parent="d_notif" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- notificationId: String {key}&lt;br&gt;- message: String&lt;br&gt;- suggestedZoneId: String&lt;br&gt;- sentAt: LocalDateTime&lt;br&gt;- priority: String" vertex="1">
+          <mxGeometry height="82" width="300" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_notif_sep" parent="d_notif" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="300" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="d_notif_m" parent="d_notif" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ createAlert(driverId: String, altZone: Zone): Notification&lt;br&gt;+ createRuleDecisionAlert(plannerId: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;ver: RuleVersion): Notification&lt;br&gt;+ markSent(timestamp: LocalDateTime): void&lt;br&gt;+ getMessage(): String" vertex="1">
+          <mxGeometry height="114" width="300" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="d_viol" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="Violation" vertex="1">
+          <mxGeometry height="222" width="290" x="1590" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="d_viol_a" parent="d_viol" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- violationId: String {key}&lt;br&gt;- licensePlate: String&lt;br&gt;- detectedAt: LocalDateTime&lt;br&gt;- reason: String&lt;br&gt;- fineAmount: double&lt;br&gt;- status: String" vertex="1">
+          <mxGeometry height="96" width="290" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_viol_sep" parent="d_viol" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="290" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="d_viol_m" parent="d_viol" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; Violation(z: Zone, veh: Vehicle,&lt;br&gt;&amp;nbsp;&amp;nbsp;b: Booking, reason: String, fine: double)&lt;br&gt;+ issueFine(): void&lt;br&gt;+ getFineAmount(): double" vertex="1">
+          <mxGeometry height="90" width="290" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="d_rule" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="Rule" vertex="1">
+          <mxGeometry height="278" width="300" x="1955" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="d_rule_a" parent="d_rule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- ruleId: String {key}&lt;br&gt;- allowedUse: String&lt;br&gt;- days: String&lt;br&gt;- startTime: LocalTime&lt;br&gt;- endTime: LocalTime&lt;br&gt;- price: double&lt;br&gt;- copiedFromRuleId: String" vertex="1">
+          <mxGeometry height="110" width="300" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_rule_sep" parent="d_rule" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="300" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="d_rule_m" parent="d_rule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; Rule(use: String, days: String,&lt;br&gt;&amp;nbsp;&amp;nbsp;start: LocalTime, end: LocalTime, price: double)&lt;br&gt;+ validate(): boolean&lt;br&gt;+ addVersion(plannerId: String, nextVer: int): RuleVersion&lt;br&gt;+ copyFor(targetZone: Zone, plannerId: String): Rule&lt;br&gt;+ getRuleId(): String&lt;br&gt;+ getAllowedUse(): String" vertex="1">
+          <mxGeometry height="132" width="300" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="d_rulever" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.3;fontSize=11;fontFamily=Helvetica;html=1;fontColor=#000000;" value="RuleVersion" vertex="1">
+          <mxGeometry height="292" width="290" x="2330" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="d_rulever_a" parent="d_rulever" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="- ruleVersionId: String {key}&lt;br&gt;- versionNumber: int&lt;br&gt;- effectiveDate: LocalDate&lt;br&gt;- approvalStatus: String = &amp;quot;PENDING&amp;quot;&lt;br&gt;- reviewerComments: String&lt;br&gt;- reviewedAt: LocalDateTime&lt;br&gt;- isEmergency: boolean = false" vertex="1">
+          <mxGeometry height="110" width="290" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="d_rulever_sep" parent="d_rulever" style="line;strokeWidth=1;strokeColor=#000000;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="8" width="290" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="d_rulever_m" parent="d_rulever" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=4;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; RuleVersion(verNo: int, status: String)&lt;br&gt;+ isPending(): boolean&lt;br&gt;+ approve(headId: String, comments: String): void&lt;br&gt;+ reject(headId: String, comments: String): void&lt;br&gt;+ getVersionNumber(): int&lt;br&gt;+ getApprovalStatus(): String&lt;br&gt;+ getEffectiveDate(): LocalDate" vertex="1">
+          <mxGeometry height="146" width="290" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="a_co_dr" edge="1" parent="1" source="d_company" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.408;entryDx=0;entryDy=0;" target="d_driver">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_co_dr_s" connectable="0" parent="a_co_dr" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.7" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_co_dr_t" connectable="0" parent="a_co_dr" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.65" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_co_ve" edge="1" parent="1" source="d_company" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="d_vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="965" />
+              <mxPoint x="915" y="965" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_co_ve_s" connectable="0" parent="a_co_ve" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.93" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_co_ve_t" connectable="0" parent="a_co_ve" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.93" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_dr_ve" edge="1" parent="1" source="d_driver" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.448;entryDx=0;entryDy=0;" target="d_vehicle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_dr_ve_s" connectable="0" parent="a_dr_ve" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.68" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_dr_ve_t" connectable="0" parent="a_dr_ve" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.62" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_co_sc" edge="1" parent="1" source="d_company" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.321;exitY=1;exitDx=0;exitDy=0;entryX=0.281;entryY=0;entryDx=0;entryDy=0;" target="d_sched">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_co_sc_s" connectable="0" parent="a_co_sc" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.82" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_co_sc_t" connectable="0" parent="a_co_sc" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.82" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_st_zn" edge="1" parent="1" source="d_street" style="startArrow=diamondThin;startFill=1;startSize=12;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.3;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.233;entryDx=0;entryDy=0;" target="d_zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_st_zn_s" connectable="0" parent="a_st_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.55" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_st_zn_t" connectable="0" parent="a_st_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.6" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_zn_rl" edge="1" parent="1" source="d_zone" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.776;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="d_rule">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1765" y="1070" />
+              <mxPoint x="2105" y="1070" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_zn_rl_s" connectable="0" parent="a_zn_rl" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.88" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_zn_rl_t" connectable="0" parent="a_zn_rl" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.86" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_rl_rv" edge="1" parent="1" source="d_rule" style="startArrow=diamondThin;startFill=1;startSize=12;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.3;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.476;entryDx=0;entryDy=0;" target="d_rulever">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_rl_rv_s" connectable="0" parent="a_rl_rv" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.45" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_rl_rv_t" connectable="0" parent="a_rl_rv" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1..*" vertex="1">
+          <mxGeometry relative="1" x="0.55" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_pl_zn" edge="1" parent="1" source="d_planner" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.178;entryDx=0;entryDy=0;" target="d_zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_pl_zn_s" connectable="0" parent="a_pl_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.65" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_pl_zn_t" connectable="0" parent="a_pl_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.62" y="-12" as="geometry">
+            <mxPoint x="-13" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_pl_rv" edge="1" parent="1" source="d_planner" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.682;exitY=1;exitDx=0;exitDy=0;entryX=0.241;entryY=0;entryDx=0;entryDy=0;" target="d_rulever">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2090" y="965" />
+              <mxPoint x="2400" y="965" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_pl_rv_s" connectable="0" parent="a_pl_rv" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.9" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_pl_rv_t" connectable="0" parent="a_pl_rv" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.88" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_hd_rv" edge="1" parent="1" source="d_head" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.812;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="d_rulever">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_hd_rv_s" connectable="0" parent="a_hd_rv" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.82" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_hd_rv_t" connectable="0" parent="a_hd_rv" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.82" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_sc_bk" edge="1" parent="1" source="d_sched" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.512;entryDx=0;entryDy=0;" target="d_booking">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_sc_bk_s" connectable="0" parent="a_sc_bk" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.6" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_sc_bk_t" connectable="0" parent="a_sc_bk" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.55" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_sc_dr" edge="1" parent="1" source="d_sched" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.781;exitY=0;exitDx=0;exitDy=0;entryX=0.231;entryY=1;entryDx=0;entryDy=0;" target="d_driver">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="1010" />
+              <mxPoint x="490" y="1010" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_sc_dr_s" connectable="0" parent="a_sc_dr" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_sc_dr_t" connectable="0" parent="a_sc_dr" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_sc_ve" edge="1" parent="1" source="d_sched" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.906;exitY=0;exitDx=0;exitDy=0;entryX=0.103;entryY=1;entryDx=0;entryDy=0;" target="d_vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="1032" />
+              <mxPoint x="800" y="1032" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_sc_ve_s" connectable="0" parent="a_sc_ve" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.88" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_sc_ve_t" connectable="0" parent="a_sc_ve" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.88" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_sc_zn" edge="1" parent="1" source="d_sched" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.104;entryY=1;entryDx=0;entryDy=0;" target="d_zone">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="1480" />
+              <mxPoint x="1540" y="1480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_sc_zn_s" connectable="0" parent="a_sc_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.94" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_sc_zn_t" connectable="0" parent="a_sc_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.94" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_bk_dr" edge="1" parent="1" source="d_booking" style="endArrow=none;strokeColor=#000000;strokeWidth=1.3;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.355;exitY=0;exitDx=0;exitDy=0;entryX=0.577;entryY=1;entryDx=0;entryDy=0;" target="d_driver">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_bk_dr_s" connectable="0" parent="a_bk_dr" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.78" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_bk_dr_t" connectable="0" parent="a_bk_dr" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.78" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_bk_ve" edge="1" parent="1" source="d_booking" style="endArrow=none;strokeColor=#000000;strokeWidth=1.3;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.742;exitY=0;exitDx=0;exitDy=0;entryX=0.448;entryY=1;entryDx=0;entryDy=0;" target="d_vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="1065" />
+              <mxPoint x="900" y="1065" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_bk_ve_s" connectable="0" parent="a_bk_ve" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.82" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_bk_ve_t" connectable="0" parent="a_bk_ve" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.82" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_bk_zn" edge="1" parent="1" source="d_booking" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.179;entryY=1;entryDx=0;entryDy=0;" target="d_zone">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="625" y="1450" />
+              <mxPoint x="1565" y="1450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_bk_zn_s" connectable="0" parent="a_bk_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.92" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_bk_zn_t" connectable="0" parent="a_bk_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.92" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_ov_zn" edge="1" parent="1" source="d_override" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.593;exitY=0;exitDx=0;exitDy=0;entryX=0.269;entryY=1;entryDx=0;entryDy=0;" target="d_zone">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1006.1" y="1090" />
+              <mxPoint x="1020" y="1090" />
+              <mxPoint x="1020" y="1040" />
+              <mxPoint x="1610.1" y="1040" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_ov_zn_s" connectable="0" parent="a_ov_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.88" y="-14" as="geometry">
+            <mxPoint x="-14" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_ov_zn_t" connectable="0" parent="a_ov_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.88" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_nf_zn" edge="1" parent="1" source="d_notif" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;fontSize=9;fontColor=#000000;fontFamily=Helvetica;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.388;entryY=1;entryDx=0;entryDy=0;" target="d_zone" value="suggests">
+          <mxGeometry relative="1" x="-0.02" y="-12" as="geometry">
+            <Array as="points">
+              <mxPoint x="1360" y="1112" />
+              <mxPoint x="1635" y="1112" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_nf_zn_s" connectable="0" parent="a_nf_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.82" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_nf_zn_t" connectable="0" parent="a_nf_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.82" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_nf_dr" edge="1" parent="1" source="d_notif" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.233;exitY=0;exitDx=0;exitDy=0;entryX=0.462;entryY=1;entryDx=0;entryDy=0;" target="d_driver">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1280" y="990" />
+              <mxPoint x="550" y="990" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_nf_dr_s" connectable="0" parent="a_nf_dr" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.9" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_nf_dr_t" connectable="0" parent="a_nf_dr" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.9" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_nf_pl" edge="1" parent="1" source="d_notif" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.1;fontSize=9;fontColor=#000000;fontFamily=Helvetica;labelBackgroundColor=none;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.8;exitY=0;exitDx=0;exitDy=0;entryX=0.273;entryY=1;entryDx=0;entryDy=0;" target="d_planner" value="alerts (U04)">
+          <mxGeometry relative="1" x="0.05" y="-12" as="geometry">
+            <Array as="points">
+              <mxPoint x="1450" y="1050" />
+              <mxPoint x="2000" y="1050" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_nf_pl_s" connectable="0" parent="a_nf_pl" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.9" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_nf_pl_t" connectable="0" parent="a_nf_pl" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.9" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_vl_zn" edge="1" parent="1" source="d_viol" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.2;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.414;exitY=0;exitDx=0;exitDy=0;entryX=0.612;entryY=1;entryDx=0;entryDy=0;" target="d_zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_vl_zn_s" connectable="0" parent="a_vl_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.7" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_vl_zn_t" connectable="0" parent="a_vl_zn" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.7" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_vl_ve" edge="1" parent="1" source="d_viol" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.414;exitY=1;exitDx=0;exitDy=0;entryX=0.19;entryY=1;entryDx=0;entryDy=0;" target="d_vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1710" y="1512" />
+              <mxPoint x="825" y="1512" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_vl_ve_s" connectable="0" parent="a_vl_ve" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.93" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="a_vl_ve_t" connectable="0" parent="a_vl_ve" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.93" y="-12" as="geometry" />
+        </mxCell>
+        <mxCell id="a_vl_bk" edge="1" parent="1" source="d_viol" style="endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.241;exitY=1;exitDx=0;exitDy=0;entryX=0.71;entryY=1;entryDx=0;entryDy=0;" target="d_booking">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1659.9" y="1450" />
+              <mxPoint x="690" y="1450" />
+              <mxPoint x="690" y="1336" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_vl_bk_s" connectable="0" parent="a_vl_bk" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.9249" y="-14" as="geometry">
+            <mxPoint x="-6" y="-44" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a_vl_bk_t" connectable="0" parent="a_vl_bk" style="edgeLabel;fontSize=9;fontColor=#000000;fontFamily=Helvetica;fillColor=none;labelBackgroundColor=none;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.9235" y="-14" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_comp" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&lt;data&gt;&amp;lt;&amp;lt;data access&amp;gt;&amp;gt;&lt;br&gt;CompanyDAO&lt;/data&gt;" vertex="1">
+          <mxGeometry height="222" width="240" x="78" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_comp_m" parent="dao_comp" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ findCompanyById(id: String):&lt;br&gt;&amp;nbsp;&amp;nbsp;DeliveryCompany" vertex="1">
+          <mxGeometry height="186" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_drv" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&lt;data&gt;&amp;lt;&amp;lt;data access&amp;gt;&amp;gt;&lt;br&gt;DriverDAO&lt;/data&gt;" vertex="1">
+          <mxGeometry height="222" width="240" x="334" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_drv_m" parent="dao_drv" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ findDriverById(id: String): Driver&lt;br&gt;+ licenseExists(lic: String): boolean&lt;br&gt;+ listActiveDrivers(compId: String):&lt;br&gt;&amp;nbsp;&amp;nbsp;List&amp;lt;Driver&amp;gt;&lt;br&gt;+ insertDriver(d: Driver, compId: String): void&lt;br&gt;+ updateStatus(id: String, st: String): void" vertex="1">
+          <mxGeometry height="186" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_veh" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&lt;data&gt;&amp;lt;&amp;lt;data access&amp;gt;&amp;gt;&lt;br&gt;VehicleDAO&lt;/data&gt;" vertex="1">
+          <mxGeometry height="222" width="240" x="590" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_veh_m" parent="dao_veh" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ findVehicleById(id: String): Vehicle&lt;br&gt;+ findVehicleByPlate(plate: String): Vehicle&lt;br&gt;+ plateExists(plate: String): boolean&lt;br&gt;+ listActiveVehicles(compId: String):&lt;br&gt;&amp;nbsp;&amp;nbsp;List&amp;lt;Vehicle&amp;gt;&lt;br&gt;+ insertVehicle(v: Vehicle, compId: String): void&lt;br&gt;+ updateStatus(id: String, st: String): void" vertex="1">
+          <mxGeometry height="186" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_sched" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&lt;data&gt;&amp;lt;&amp;lt;data access&amp;gt;&amp;gt;&lt;br&gt;ScheduleDAO&lt;/data&gt;" vertex="1">
+          <mxGeometry height="222" width="240" x="846" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_sched_m" parent="dao_sched" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ saveSchedule(s: RecurringSchedule): void&lt;br&gt;+ findSchedulesByCompany(id: String):&lt;br&gt;&amp;nbsp;&amp;nbsp;List&amp;lt;RecurringSchedule&amp;gt;&lt;br&gt;+ updateScheduleStatus(s): void" vertex="1">
+          <mxGeometry height="186" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_book" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&lt;data&gt;&amp;lt;&amp;lt;data access&amp;gt;&amp;gt;&lt;br&gt;BookingDAO&lt;/data&gt;" vertex="1">
+          <mxGeometry height="222" width="240" x="1102" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_book_m" parent="dao_book" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ saveBooking(b: Booking): void&lt;br&gt;+ findActiveBookingsByZone(zId): List&amp;lt;Booking&amp;gt;&lt;br&gt;+ findActiveBookingByPlate(zId, plate, at):&lt;br&gt;&amp;nbsp;&amp;nbsp;Booking&lt;br&gt;+ hasUpcomingBookingsByDriver(dId): boolean&lt;br&gt;+ hasUpcomingBookingsByVehicle(vId): boolean&lt;br&gt;+ getCompanyPeakShare(cId, d, t): double&lt;br&gt;+ findAlternativeSlots(zId, d, t): List&amp;lt;LocalTime&amp;gt;&lt;br&gt;+ updateBookingStatus(b: Booking): void" vertex="1">
+          <mxGeometry height="186" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_viol" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&lt;data&gt;&amp;lt;&amp;lt;data access&amp;gt;&amp;gt;&lt;br&gt;ViolationDAO&lt;/data&gt;" vertex="1">
+          <mxGeometry height="222" width="240" x="1358" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_viol_m" parent="dao_viol" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ saveViolation(v: Violation): void&lt;br&gt;+ findViolationsByPlate(plate: String):&lt;br&gt;&amp;nbsp;&amp;nbsp;List&amp;lt;Violation&amp;gt;" vertex="1">
+          <mxGeometry height="186" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_notif" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&lt;data&gt;&amp;lt;&amp;lt;data access&amp;gt;&amp;gt;&lt;br&gt;NotificationDAO&lt;/data&gt;" vertex="1">
+          <mxGeometry height="222" width="240" x="1614" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_notif_m" parent="dao_notif" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ saveAndSendAlert(a: Notification): void&lt;br&gt;+ findAlertsByDriver(driverId: String):&lt;br&gt;&amp;nbsp;&amp;nbsp;List&amp;lt;Notification&amp;gt;" vertex="1">
+          <mxGeometry height="186" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_street" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&lt;data&gt;&amp;lt;&amp;lt;data access&amp;gt;&amp;gt;&lt;br&gt;StreetDAO&lt;/data&gt;" vertex="1">
+          <mxGeometry height="222" width="240" x="1870" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_street_m" parent="dao_street" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ getStreet(streetId: String): Street&lt;br&gt;+ findAllStreets(): List&amp;lt;Street&amp;gt;" vertex="1">
+          <mxGeometry height="186" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_zone" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&lt;data&gt;&amp;lt;&amp;lt;data access&amp;gt;&amp;gt;&lt;br&gt;ZoneDAO&lt;/data&gt;" vertex="1">
+          <mxGeometry height="222" width="240" x="2126" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_zone_m" parent="dao_zone" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ findZoneById(zoneId: String): Zone&lt;br&gt;+ zoneNumberExists(stId, num): boolean&lt;br&gt;+ getZonesByStreet(stId): List&amp;lt;Zone&amp;gt;&lt;br&gt;+ findAvailableZones(loc, minLen): List&amp;lt;Zone&amp;gt;&lt;br&gt;+ findNearbyAvailableZone(zId, len): Zone&lt;br&gt;+ saveZone(zone: Zone, stId: String): String&lt;br&gt;+ updateFreeMeters(zone: Zone): void&lt;br&gt;+ saveEmergencyOverride(&lt;br&gt;&amp;nbsp;&amp;nbsp;o: EmergencyOverride): void" vertex="1">
+          <mxGeometry height="186" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_rule" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=36;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=none;swimlaneFillColor=none;strokeColor=#000000;strokeWidth=1.2;fontSize=10;fontFamily=Helvetica;html=1;fontColor=#000000;" value="&lt;data&gt;&amp;lt;&amp;lt;data access&amp;gt;&amp;gt;&lt;br&gt;RuleDAO&lt;/data&gt;" vertex="1">
+          <mxGeometry height="222" width="240" x="2382" y="1654" as="geometry" />
+        </mxCell>
+        <mxCell id="dao_rule_m" parent="dao_rule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;spacingTop=6;whiteSpace=wrap;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontFamily=Helvetica;html=1;fontColor=#000000;" value="+ getRulesByStreet(stId): List&amp;lt;Rule&amp;gt;&lt;br&gt;+ getLatestVersionNumber(ruleId: String): int&lt;br&gt;+ saveRule(r: Rule, zoneId: String): String&lt;br&gt;+ findPendingVersions(): List&amp;lt;RuleVersion&amp;gt;&lt;br&gt;+ getVersion(verId: String): RuleVersion&lt;br&gt;+ saveVersion(v: RuleVersion): void" vertex="1">
+          <mxGeometry height="186" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="bus_ctrl_dom" edge="1" parent="1" style="dashed=1;dashPattern=5 4;endArrow=open;endFill=0;strokeColor=#000000;strokeWidth=1.4;fontSize=10;fontStyle=1;fontColor=#000000;fontFamily=Helvetica;labelBackgroundColor=none;" value="Controllers orchestrate Domain entities (see Dependency Matrix below)">
+          <mxGeometry relative="1" y="210" as="geometry">
+            <mxPoint x="1350" y="562" as="sourcePoint" />
+            <mxPoint x="1350" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
