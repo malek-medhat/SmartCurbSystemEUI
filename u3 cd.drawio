@@ -1,0 +1,179 @@
+<mxfile host="app.diagrams.net" agent="draw.io">
+  <diagram id="u03-set-rules" name="U03 - Set rules">
+    <mxGraphModel dx="732" dy="736" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1620" pageHeight="920" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="u03-set-rules_title_1" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=16;fontStyle=1;shadow=0;" value="U3 set rules" vertex="1">
+          <mxGeometry height="26" width="341" x="160" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="u3_planner" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=12;fontStyle=0;shadow=0;" value="Traffic Planner" vertex="1">
+          <mxGeometry height="68" width="36" x="70" y="296" as="geometry" />
+        </mxCell>
+        <mxCell id="u3_view" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;shadow=0;" value="&lt;u&gt;:SetRuleView&lt;/u&gt;" vertex="1">
+          <mxGeometry height="56" width="140" x="340" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="u3_ctrl" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;shadow=0;" value="&lt;u&gt;:RuleController&lt;/u&gt;" vertex="1">
+          <mxGeometry height="56" width="150" x="860" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="u3_zdao" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;shadow=0;" value="&lt;u&gt;:ZoneDAO&lt;/u&gt;" vertex="1">
+          <mxGeometry height="56" width="150" x="890" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="u3_rdao" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;shadow=0;" value="&lt;u&gt;:RuleDAO&lt;/u&gt;" vertex="1">
+          <mxGeometry height="56" width="140" x="1300" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="u3_zone" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;shadow=0;" value="&lt;u&gt;:Zone&lt;/u&gt;" vertex="1">
+          <mxGeometry height="56" width="140" x="370" y="437" as="geometry" />
+        </mxCell>
+        <mxCell id="u3_rule" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;shadow=0;" value="&lt;u&gt;:Rule&lt;/u&gt;" vertex="1">
+          <mxGeometry height="56" width="150" x="860" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="u3_rv" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;shadow=0;" value="&lt;u&gt;:RuleVersion&lt;/u&gt;" vertex="1">
+          <mxGeometry height="56" width="140" x="1258" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_link_2" edge="1" parent="1" source="u3_planner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=none;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shadow=0;" target="u3_view">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_link_3" edge="1" parent="1" source="u3_view" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=none;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shadow=0;" target="u3_ctrl">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_link_4" edge="1" parent="1" source="u3_ctrl" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=none;startArrow=none;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;shadow=0;" target="u3_zdao">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_link_5" edge="1" parent="1" source="u3_ctrl" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=none;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shadow=0;" target="u3_rdao">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_link_6" edge="1" parent="1" source="u3_ctrl" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=none;startArrow=none;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;shadow=0;" target="u3_zone">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="890" y="424" />
+              <mxPoint x="480" y="424" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_link_7" edge="1" parent="1" source="u3_ctrl" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=none;startArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;shadow=0;" target="u3_rule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_link_8" edge="1" parent="1" source="u3_rule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=none;startArrow=none;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;shadow=0;" target="u3_rule">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="905" y="624" />
+              <mxPoint x="965" y="624" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_link_9" edge="1" parent="1" source="u3_rule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;endArrow=none;startArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;shadow=0;" target="u3_rv">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_msg_10" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=11;shadow=0;spacing=0;" value="1: enterRule(zoneId, allowedUse,&lt;br&gt;days, startTime, endTime, price)" vertex="1">
+          <mxGeometry height="31" width="173" x="172" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_arr_11" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;shadow=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="244" y="265" as="sourcePoint" />
+            <mxPoint x="274" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_msg_12" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=11;shadow=0;spacing=0;" value="9: showRuleStatus(ruleId,&lt;br&gt;versionNumber, pending)" vertex="1">
+          <mxGeometry height="31" width="136" x="190" y="352" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_arr_13" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;shadow=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="273" y="390" as="sourcePoint" />
+            <mxPoint x="243" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_msg_14" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=11;shadow=0;spacing=0;" value="2: createRule(zoneId, allowedUse, days,&lt;br&gt;startTime, endTime, price, plannerId)" vertex="1">
+          <mxGeometry height="31" width="208" x="510" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_arr_15" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;shadow=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="729" y="297" as="sourcePoint" />
+            <mxPoint x="759" y="297" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_msg_16" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=11;shadow=0;spacing=0;" value="8: ruleSubmitted(ruleId,&lt;br&gt;versionNumber, pending)" vertex="1">
+          <mxGeometry height="31" width="133" x="510" y="372" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_arr_17" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;shadow=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="692" y="390" as="sourcePoint" />
+            <mxPoint x="662" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_msg_18" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=11;shadow=0;spacing=0;" value="3: getZone(zoneId),&lt;br&gt;returns zone" vertex="1">
+          <mxGeometry height="31" width="106" x="968" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_arr_19" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;shadow=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="957" y="228" as="sourcePoint" />
+            <mxPoint x="957" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_msg_20" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=11;shadow=0;spacing=0;" value="7: saveRule(rule, zoneId),&lt;br&gt;returns ruleId" vertex="1">
+          <mxGeometry height="31" width="136" x="1050" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_arr_21" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;shadow=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1200" y="305" as="sourcePoint" />
+            <mxPoint x="1230" y="305" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_msg_22" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=11;shadow=0;spacing=0;" value="[alt before 6: rule exists]&lt;br&gt;getLatestVersionNumber(ruleId)" vertex="1">
+          <mxGeometry height="31" width="166" x="1092" y="352" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_arr_23" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;shadow=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1160" y="390" as="sourcePoint" />
+            <mxPoint x="1190" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_msg_24" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=11;shadow=0;spacing=0;" value="4: allowsUse(allowedUse), returns boolean" vertex="1">
+          <mxGeometry height="17" width="219" x="576" y="452" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_arr_25" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;shadow=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="445" as="sourcePoint" />
+            <mxPoint x="670" y="445" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_msg_26" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=11;shadow=0;spacing=0;" value="5: create Rule(allowedUse, days,&lt;br&gt;startTime, endTime, price)" vertex="1">
+          <mxGeometry height="31" width="172" x="968" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_arr_27" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;shadow=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="957" y="410" as="sourcePoint" />
+            <mxPoint x="957" y="434" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_msg_28" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=11;shadow=0;spacing=0;" value="6: addVersion(plannerId), returns version" vertex="1">
+          <mxGeometry height="17" width="209" x="968" y="458" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_arr_29" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;shadow=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="957" y="458" as="sourcePoint" />
+            <mxPoint x="957" y="476" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_msg_30" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=11;shadow=0;spacing=0;" value="5.1: validate(), returns boolean" vertex="1">
+          <mxGeometry height="17" width="159" x="856" y="652" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_arr_31" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;shadow=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="922" y="645" as="sourcePoint" />
+            <mxPoint x="950" y="645" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u03-set-rules_msg_32" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=nowrap;strokeColor=none;fillColor=none;fontColor=#000000;fontFamily=Helvetica;fontSize=11;shadow=0;spacing=0;" value="6.1: create RuleVersion(&lt;br&gt;versionNumber, pending)" vertex="1">
+          <mxGeometry height="31" width="133" x="1108" y="506" as="geometry" />
+        </mxCell>
+        <mxCell id="u03-set-rules_arr_33" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=6;html=1;strokeColor=#000000;strokeWidth=1.1;rounded=0;shadow=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1160" y="499" as="sourcePoint" />
+            <mxPoint x="1190" y="499" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
